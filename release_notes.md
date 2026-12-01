@@ -1,5 +1,7 @@
 # Release notes
 
+- Consolidate the Synology DiskStation and DSM favicon signatures into `synology.yaml` under `product:synology-nas` and `type:nas`. Preserve the existing title and certificate alternatives and register the three retired rule UUIDs. Retire the imported aliases and reconcile the tags to refresh historical results.
+
 - Classify HTTP server implementations as `type:webserver` using their
   existing product rules.
 

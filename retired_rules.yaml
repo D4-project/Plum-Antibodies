@@ -10,3 +10,12 @@ retired_rules:
 - name: elastic-database
   uuid: 6e569407-9ed6-501c-8660-aefee60f2136
   replaced_by: 39de06b7-6eb7-5e07-8be9-b0ac4a1bac89
+- name: synology-diskstation-mana
+  uuid: 84353664-8b9d-50c8-abaa-1b457cf92735
+  replaced_by: 8ef6a0d3-b2fb-5ac6-ba1d-59f8a274a701
+- name: synology-diskstation
+  uuid: 2cc7d958-26c8-54b3-bd40-febb7f96050d
+  replaced_by: 8ef6a0d3-b2fb-5ac6-ba1d-59f8a274a701
+- name: synology-dsm-4-2
+  uuid: 100c0738-ae10-5f0e-8930-2a71add5e968
+  replaced_by: 8ef6a0d3-b2fb-5ac6-ba1d-59f8a274a701
