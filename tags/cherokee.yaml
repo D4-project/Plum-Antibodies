@@ -1,0 +1,14 @@
+name: cherokee
+description: Detect Cherokee Web Server
+uuid: 5e400f6b-f43f-5536-8a0e-d4fddfaf0352
+query: >-
+  http_server:Cherokee
+  OR http_server.bg:"Cherokee/"
+tags:
+- proto:http
+- type:webserver
+- vendor:cherokee
+- product:cherokee
+references:
+- https://cherokee-project.com/doc/config_general.html#server_tokens
+version: 20261202T132022Z

@@ -1,0 +1,14 @@
+name: monkey-http-server
+description: Detect Monkey HTTP Server
+uuid: 1c4fa153-091a-58bc-b4d1-223e399579ac
+query: >-
+  http_server:Monkey
+  OR http_server.bg:"Monkey/"
+tags:
+- proto:http
+- type:webserver
+- vendor:monkey
+- product:monkey-http-server
+references:
+- https://github.com/monkey/monkey/blob/9f511c6a4d89b5e495cba05023d72755a644ed15/mk_server/mk_config.c#L499-L517
+version: 20261202T132022Z

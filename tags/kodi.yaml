@@ -1,0 +1,17 @@
+name: kodi
+description: Detect the Kodi web interface
+uuid: 606f5267-dc45-57d8-8023-b2e02b113a19
+query: >-
+  http_title.bg:"Chorus 2 - Kodi web interface"
+  OR http_favicon_sha256:d323c9a07a3d51bb40cf58f640598f49e42cf12c919cf9de9ae7e90c10143f20
+  OR http_favicon_md5:f9ae61bf814b7a2542261305399fcece
+  OR http_favicon_mmhash:598364992
+tags:
+- proto:http
+- vendor:kodi
+- product:kodi
+references:
+- https://kodi.wiki/view/Web_interface
+- https://github.com/xbmc/chorus2/blob/7d0585a1d611725c57cf49d7d0873aa472d50538/dist/index.html
+- https://github.com/xbmc/chorus2/blob/7d0585a1d611725c57cf49d7d0873aa472d50538/dist/favicon.png
+version: 20261202T132022Z

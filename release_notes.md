@@ -1,5 +1,10 @@
 # Release notes
 
+- Add Abyss Web Server, Cherokee, Monkey HTTP Server, Cockpit, Adobe
+  Experience Manager, Kodi, and PAW Server for Android detections from
+  passive response evidence and upstream references (issues #550–#556).
+  Thanks to the Nikto contributors for the discovery leads.
+
 - Flag rule operands with leading or trailing whitespace in the sanity checker.
   Align CyberPanel and other affected signatures with the engine's trimmed text.
   Telnet XDISPLOC requires visible evidence of option 0x20, either escaped

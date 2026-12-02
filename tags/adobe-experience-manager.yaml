@@ -1,0 +1,15 @@
+name: adobe-experience-manager
+description: Detect Adobe Experience Manager
+uuid: 93f30aab-c837-5502-93a2-df62511fd12f
+query: >-
+  http_title.bg:"AEM Sign In"
+  OR http_favicon_sha256:e6daad5d93483193d0388402b532ee70aa88e4caddf132d1f0a79b17a14c4c0d
+tags:
+- proto:http
+- type:cms
+- vendor:adobe
+- product:adobe-experience-manager
+references:
+- https://experienceleague.adobe.com/en/docs/experience-manager-65/content/implementing/developing/devtools/developing-with-crxde-lite
+- https://experienceleague.adobe.com/en/docs/experience-manager-learn/foundation/development/set-up-a-local-aem-development-environment
+version: 20261202T132022Z

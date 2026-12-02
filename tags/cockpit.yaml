@@ -1,0 +1,18 @@
+name: cockpit
+description: Detect the Cockpit web console
+uuid: 036b9c74-ca35-5b25-adf1-156bb84f2ade
+query: >-
+  http_favicon_sha256:3589d8321189e8d70f310d64b2707168ee737f6f5568ae63dcb0c808c835907c
+  OR http_favicon_md5:1fc7cae698df435ae48006cf000b833c
+  OR http_favicon_mmhash:-33280519
+  OR http_favicon_sha256:37f686703390054956658381d270ce8af9c7c924b4b767183daf855a1025b70a
+  OR http_favicon_md5:8ba32b106efcc81d872a8b1723b48959
+  OR http_favicon_mmhash:-566841642
+tags:
+- proto:http
+- vendor:cockpit-project
+- product:cockpit
+references:
+- https://docs.cockpit-project.org/cockpit-guide/latest/man/cockpit-ws.8.html
+- https://github.com/cockpit-project/cockpit/tree/3372232747f1225fd00f9bfb24e431fe55daaaa4/src/branding
+version: 20261202T132022Z

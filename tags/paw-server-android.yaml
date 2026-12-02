@@ -1,0 +1,12 @@
+name: paw-server-android
+description: Detect PAW Server for Android
+uuid: e8c49b72-cd54-5790-9293-7c32472df23f
+query: http_server.bg:"PAW Server" AND http_server.lk:"-android"
+tags:
+- proto:http
+- type:webserver
+- vendor:fun2code
+- product:paw-server-android
+references:
+- https://paw-project.sourceforge.net/news.html
+version: 20261202T132022Z

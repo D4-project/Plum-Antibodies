@@ -1,0 +1,12 @@
+name: abyss-web-server
+description: Detect Aprelium Abyss Web Server
+uuid: 8bef6c8d-a7f7-5450-a363-84e5c6d527a3
+query: http_server.bg:"Abyss/"
+tags:
+- proto:http
+- type:webserver
+- vendor:aprelium
+- product:abyss-web-server
+references:
+- https://forum.aprelium.com/d/653530-http-headers-disclose-used-server--version
+version: 20261202T132022Z
