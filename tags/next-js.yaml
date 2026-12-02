@@ -1,0 +1,13 @@
+name: next-js
+description: Detect Next.js
+uuid: e68da66d-3429-5c54-bc0a-4adf3475e201
+query: http_headval:x-powered-by:Next.js
+tags:
+- proto:http
+- product:next-js
+- vendor:vercel
+- type:framework
+references:
+- https://nextjs.org/docs/app/api-reference/config/next-config-js/poweredByHeader
+- https://github.com/enthec/webappanalyzer/blob/7dba7bf3e8b4f25c6a5b4b2c9f5e7a0e73e6a1bf/src/technologies/n.json
+version: 20261202T190100Z

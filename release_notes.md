@@ -1,5 +1,7 @@
 # Release notes
 
+- Add seven WebAppAnalyzer HTTP product detections and extend the existing Ghost and Backdrop CMS rules. (issue #569).
+
 - Add nine HTTP product detections from Nuclei Technologies with confirmed response headers or page titles. (issue #568).
 
 - Add four SMTP and three SSH product detections and FTP greeting coverage for Wing FTP Server from the Nmap review. (issue #567).

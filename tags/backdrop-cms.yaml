@@ -1,7 +1,7 @@
 name: backdrop-cms
-description: Detect Backdrop CMS installer
+description: Detect Backdrop CMS
 uuid: fa322d4f-66d5-47f1-84fb-c98fb9d82f43
-query: 'http_headval:x-generator.bg:"Backdrop CMS" AND http_title.bg:"Choose language | Backdrop CMS"'
+query: http_headval:x-generator.bg:"Backdrop CMS"
 tags:
 - proto:http
 - product:backdrop-cms
@@ -10,4 +10,6 @@ tags:
 - lang:php
 references:
 - https://docs.backdropcms.org/documentation/system-requirements
-version: 20261120T115636Z
+- https://backdropcms.org/
+- https://github.com/enthec/webappanalyzer/blob/7dba7bf3e8b4f25c6a5b4b2c9f5e7a0e73e6a1bf/src/technologies/b.json
+version: 20261202T190100Z
