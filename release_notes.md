@@ -1,5 +1,7 @@
 # Release notes
 
+- Add four SMTP and three SSH product detections and FTP greeting coverage for Wing FTP Server from the Nmap review. (issue #567).
+
 - Add Bitrix Site Manager, Wing FTP Server, Pantheon, Mashery, Vanilla
   Forums, Zotonic, and Quest KACE SMA detections from observed HTTP headers.
   Extend Plex Media Server and Serendipity with corroborated header

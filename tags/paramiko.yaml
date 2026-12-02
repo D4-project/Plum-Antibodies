@@ -1,0 +1,13 @@
+name: paramiko
+description: Detect Paramiko
+uuid: cbbf6ae7-983a-5662-821b-91ccb9aa0a72
+query: banner.bg:ssh-2.0-paramiko_
+tags:
+- proto:ssh
+- product:paramiko
+- vendor:paramiko
+- lang:python
+references:
+- https://www.paramiko.org/
+- https://github.com/nmap/nmap/blob/d9965ad9db62968ff7ae4c932d29376b8af4e4b4/nmap-service-probes
+version: 20261202T184650Z

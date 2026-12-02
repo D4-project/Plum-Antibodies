@@ -1,0 +1,12 @@
+name: opensmtpd
+description: Detect OpenSMTPD
+uuid: 5f61424b-ccc0-54fa-8b55-05676af1f664
+query: banner.bg:220 AND banner.lk:"ESMTP OpenSMTPD"
+tags:
+- proto:smtp
+- product:opensmtpd
+- vendor:openbsd
+references:
+- https://www.opensmtpd.org/
+- https://github.com/nmap/nmap/blob/d9965ad9db62968ff7ae4c932d29376b8af4e4b4/nmap-service-probes
+version: 20261202T184650Z

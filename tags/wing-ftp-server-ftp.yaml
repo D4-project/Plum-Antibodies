@@ -1,0 +1,13 @@
+name: wing-ftp-server-ftp
+description: Detect Wing FTP Server
+uuid: c82d7b24-bbe0-5cfe-99c1-d0074d7bea93
+query: banner.bg:"220 Wing FTP Server"
+tags:
+- proto:ftp
+- product:wing-ftp-server
+- vendor:wing-ftp-software
+- type:file-transfer
+references:
+- https://www.wftpserver.com/help/ftpserver/uoeoeia.htm
+- https://github.com/nmap/nmap/blob/d9965ad9db62968ff7ae4c932d29376b8af4e4b4/nmap-service-probes
+version: 20261202T184650Z

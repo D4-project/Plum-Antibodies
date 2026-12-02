@@ -1,0 +1,13 @@
+name: asyncssh
+description: Detect AsyncSSH
+uuid: 3c58470d-2709-508f-95b2-dda7eb20be91
+query: banner.bg:ssh-2.0-asyncssh_
+tags:
+- proto:ssh
+- product:asyncssh
+- vendor:asyncssh
+- lang:python
+references:
+- https://asyncssh.readthedocs.io/
+- https://github.com/nmap/nmap/blob/d9965ad9db62968ff7ae4c932d29376b8af4e4b4/nmap-service-probes
+version: 20261202T184650Z
