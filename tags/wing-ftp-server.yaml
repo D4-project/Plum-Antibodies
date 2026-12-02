@@ -1,0 +1,13 @@
+name: wing-ftp-server
+description: Detect Wing FTP Server
+uuid: 040f7a05-6ba0-5587-9c55-1df504a8e81b
+query: http_server.bg:"Wing FTP Server"
+tags:
+- proto:http
+- product:wing-ftp-server
+- vendor:wing-ftp-software
+- type:file-transfer
+references:
+- https://www.wftpserver.com/help/ftpserver/uoeoeia.htm
+- https://github.com/urbanadventurer/WhatWeb/blob/d279d93042d034f3fd29d5a893d44ccc0595d3f8/plugins/wing-ftp-server.rb
+version: 20261202T145501Z

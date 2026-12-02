@@ -1,5 +1,11 @@
 # Release notes
 
+- Add Bitrix Site Manager, Wing FTP Server, Pantheon, Mashery, Vanilla
+  Forums, Zotonic, and Quest KACE SMA detections from observed HTTP headers.
+  Extend Plex Media Server and Serendipity with corroborated header
+  alternatives (issues #558–#566). Thanks to the WhatWeb contributors
+  for the discovery leads.
+
 - Add Abyss Web Server, Cherokee, Monkey HTTP Server, Cockpit, Adobe
   Experience Manager, Kodi, and PAW Server for Android detections from
   passive response evidence and upstream references (issues #550–#556).

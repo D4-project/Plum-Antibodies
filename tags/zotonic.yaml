@@ -1,0 +1,14 @@
+name: zotonic
+description: Detect Zotonic
+uuid: 52380740-d27f-53ab-91b6-2d40fae584af
+query: http_server:Zotonic
+tags:
+- proto:http
+- product:zotonic
+- vendor:zotonic
+- type:cms
+- lang:erlang
+references:
+- https://github.com/zotonic/zotonic
+- https://github.com/urbanadventurer/WhatWeb/blob/d279d93042d034f3fd29d5a893d44ccc0595d3f8/plugins/zotonic.rb
+version: 20261202T145501Z
