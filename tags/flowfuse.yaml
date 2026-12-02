@@ -1,0 +1,13 @@
+name: flowfuse
+description: Detect FlowFuse
+uuid: b1ce0c90-4d5b-51cc-85aa-ffc88c3d4e5d
+query: http_title.bg:"Log in - FlowFuse"
+tags:
+- proto:http
+- product:flowfuse
+- vendor:flowfuse
+- type:automation
+references:
+- https://github.com/FlowFuse/flowfuse
+- https://github.com/projectdiscovery/nuclei-templates/blob/8deabbddb769d23845c8a64caad8bfc9cc48152c/http/technologies/flowfuse-detect.yaml
+version: 20261202T185623Z

@@ -1,0 +1,13 @@
+name: directus
+description: Detect Directus
+uuid: 537717d1-0354-596e-b3de-7feb4a40b6ce
+query: http_headval:x-powered-by:Directus
+tags:
+- proto:http
+- product:directus
+- vendor:directus
+- type:cms
+references:
+- https://directus.io/
+- https://github.com/projectdiscovery/nuclei-templates/blob/8deabbddb769d23845c8a64caad8bfc9cc48152c/http/technologies/directus-detect.yaml
+version: 20261202T185623Z

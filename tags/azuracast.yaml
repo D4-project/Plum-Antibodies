@@ -1,0 +1,14 @@
+name: azuracast
+description: Detect AzuraCast
+uuid: 6dc8952e-edb8-5edd-b336-3b465c44c05e
+query: http_title.bg:"Log In - AzuraCast"
+tags:
+- proto:http
+- product:azuracast
+- vendor:azuracast
+- type:streaming
+- lang:php
+references:
+- https://github.com/AzuraCast/AzuraCast
+- https://github.com/projectdiscovery/nuclei-templates/blob/8deabbddb769d23845c8a64caad8bfc9cc48152c/http/technologies/azuracast-detect.yaml
+version: 20261202T185623Z

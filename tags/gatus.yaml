@@ -1,0 +1,13 @@
+name: gatus
+description: Detect Gatus
+uuid: f9123815-7a58-5298-9a48-1429d825d48a
+query: http_title.bg:"Health Dashboard | Gatus"
+tags:
+- proto:http
+- product:gatus
+- vendor:gatus
+- type:monitoring
+references:
+- https://github.com/TwiN/gatus
+- https://github.com/projectdiscovery/nuclei-templates/blob/8deabbddb769d23845c8a64caad8bfc9cc48152c/http/technologies/gatus-detect.yaml
+version: 20261202T185623Z

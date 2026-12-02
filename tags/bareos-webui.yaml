@@ -1,0 +1,13 @@
+name: bareos-webui
+description: Detect Bareos Web UI
+uuid: 98d99822-a243-51c0-b0b9-87401158dd2c
+query: http_title.bg:"Bareos - Login"
+tags:
+- proto:http
+- product:bareos
+- vendor:bareos
+- type:backup
+references:
+- https://docs.bareos.org/IntroductionAndTutorial/Webui.html
+- https://github.com/projectdiscovery/nuclei-templates/blob/8deabbddb769d23845c8a64caad8bfc9cc48152c/http/technologies/bareos-webui-detect.yaml
+version: 20261202T185623Z

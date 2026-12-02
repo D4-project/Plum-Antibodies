@@ -1,0 +1,13 @@
+name: adonisjs
+description: Detect AdonisJS
+uuid: 122fd967-1b9a-5085-9063-dcd4d2d62b9f
+query: http_headval:x-powered-by:AdonisJs
+tags:
+- proto:http
+- product:adonisjs
+- vendor:adonisjs
+- type:framework
+references:
+- https://adonisjs.com/
+- https://github.com/projectdiscovery/nuclei-templates/blob/8deabbddb769d23845c8a64caad8bfc9cc48152c/http/technologies/adonisjs-detect.yaml
+version: 20261202T185623Z

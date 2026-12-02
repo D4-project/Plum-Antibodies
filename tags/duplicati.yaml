@@ -1,0 +1,13 @@
+name: duplicati
+description: Detect Duplicati
+uuid: fa8f438a-c4e6-59d5-b237-5bdcf5471d39
+query: http_title.bg:"Duplicati Login"
+tags:
+- proto:http
+- product:duplicati
+- vendor:duplicati
+- type:backup
+references:
+- https://github.com/duplicati/duplicati
+- https://github.com/projectdiscovery/nuclei-templates/blob/8deabbddb769d23845c8a64caad8bfc9cc48152c/http/technologies/duplicati-detect.yaml
+version: 20261202T185623Z

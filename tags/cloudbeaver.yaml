@@ -1,0 +1,14 @@
+name: cloudbeaver
+description: Detect CloudBeaver
+uuid: 9be4840d-d29e-5b58-b9fe-6c67336b1ebe
+query: http_title.bg:"CloudBeaver Community"
+tags:
+- proto:http
+- product:cloudbeaver
+- vendor:dbeaver
+- type:database-management
+- lang:java
+references:
+- https://github.com/dbeaver/cloudbeaver
+- https://github.com/projectdiscovery/nuclei-templates/blob/8deabbddb769d23845c8a64caad8bfc9cc48152c/http/technologies/cloudbeaver-detect.yaml
+version: 20261202T185623Z
