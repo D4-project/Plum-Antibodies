@@ -10,6 +10,10 @@ python3 -m venv .venv
 
 It exits non-zero if any rule is invalid. Check per-rule output and exit status; warnings must be fixed.
 
+An operand with surrounding whitespace fails validation. For example, replace
+`http_title:" Login - CyberPanel "` with `http_title:"login - cyberpanel"`.
+The checker identifies the rule file and the affected field.
+
 Query validation distinguishes quoted literal parentheses from runtime grouping
 syntax. Values such as `banner.lk:"(Debian)"`, `http_title.lk:"phpinfo()"` and
 `http_server.lk:"(Win64)"` must be quoted. Their unquoted forms fail validation

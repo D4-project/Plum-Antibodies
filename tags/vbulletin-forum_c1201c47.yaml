@@ -3,7 +3,7 @@ description: Detect vBulletin forum
 uuid: 1568ec8e-128d-5e01-8f2c-ddcfe2101bc1
 query: http_favicon_md5:C1201C47C81081C7F0930503CAE7F71A
   OR http_cookiename:bbsessionhash
-  OR http_title.lk:" - Powered by vBulletin"
+  OR http_title.lk:"- Powered by vBulletin"
 tags:
 - proto:http
 - product:vbulletin-forum
@@ -14,4 +14,4 @@ references:
 - https://www.vbulletin.com/
 - https://dev.vbulletin.com/docs/onepage/
 - https://github.com/urbanadventurer/WhatWeb/blob/master/plugins/vbulletin.rb
-version: 20261025T072835Z
+version: 20261202T103102Z

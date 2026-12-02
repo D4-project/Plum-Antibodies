@@ -18,6 +18,7 @@ if str(REPOSITORY_ROOT) not in sys.path:
 from plum_antibodies import (  # pylint: disable=wrong-import-position
     TagValidationError,
     validate_tags,
+    validate_term_whitespace,
 )
 
 try:
@@ -248,6 +249,12 @@ def validate_query(query: object) -> None:
     tokens = tokenize_query(query)
     if not tokens:
         raise RuleError("empty query")
+    try:
+        for kind, term in tokens:
+            if kind == "TERM":
+                validate_term_whitespace(term)
+    except ValueError as error:
+        raise RuleError(str(error)) from error
     validator = QueryValidator(tokens)
     try:
         bounded = validator.parse_or()

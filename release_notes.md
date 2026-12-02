@@ -1,5 +1,10 @@
 # Release notes
 
+- Flag rule operands with leading or trailing whitespace in the sanity checker.
+  Align CyberPanel and other affected signatures with the engine's trimmed text.
+  Telnet XDISPLOC requires visible evidence of option 0x20, either escaped
+  or retained as an internal space before the next Telnet command.
+
 - Classify HTTP server implementations as `type:webserver` using their
   existing product rules.
 

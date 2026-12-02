@@ -36,8 +36,10 @@ inside a group, for example `port:443 AND (NOT banner:x OR NOT banner:y)`.
 
 ## Value matching
 
-- Rule matching is case-insensitive: query values and indexed field values are
-  normalized to lowercase before comparison.
+- Matching ignores letter case and strips surrounding whitespace. Spaces inside
+  the value are significant, including repeated spaces. Write
+  `http_title:"login - cyberpanel"` to match that title with any outer padding.
+  The validator flags leading or trailing whitespace inside a rule operand.
 - Exact matching has no modifier and is fastest.
 - `.bg` or `.begin` matches from the beginning of a value.
 - `.lk` or `.like` matches anywhere in a value.

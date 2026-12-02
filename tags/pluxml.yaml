@@ -1,7 +1,7 @@
 name: pluxml
 description: Detect PluXml CMS interface
 uuid: 258e5761-417b-4550-b918-d14876ce8baa
-query: 'http_title.bg:"PluXml - "'
+query: 'http_title.bg:"PluXml -"'
 tags:
 - proto:http
 - product:pluxml
@@ -10,4 +10,4 @@ tags:
 - lang:php
 references:
 - https://wiki.pluxml.org/docs/install/install.html
-version: 20261120T115154Z
+version: 20261202T103102Z

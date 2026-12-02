@@ -1,7 +1,7 @@
 name: sylius
 description: Detect Sylius administration login
 uuid: 68b76952-7574-4809-89c6-38e3de1d2c3c
-query: 'http_title.bg:"Sylius | "'
+query: 'http_title.bg:"Sylius |"'
 tags:
 - proto:http
 - product:sylius
@@ -10,4 +10,4 @@ tags:
 - lang:php
 references:
 - https://docs.sylius.com/public/getting-started/before-you-begin
-version: 20261120T114808Z
+version: 20261202T103102Z

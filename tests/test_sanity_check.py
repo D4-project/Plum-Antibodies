@@ -22,6 +22,25 @@ def test_valid_query_supports_groups_modifiers_and_not():
     )
 
 
+@pytest.mark.parametrize(
+    "term",
+    [
+        'http_title:" Login - CyberPanel "',
+        'banner.bg:"FTP "',
+        'http_headval:server.lk:" Apache"',
+        'nse.body:rdp.lk:"name: host\t"',
+    ],
+)
+def test_checker_reports_padded_operands_in_any_branch(term):
+    """Report the offending field and retain meaningful internal whitespace."""
+    with pytest.raises(
+        sanity_check.RuleError, match="leading or trailing whitespace"
+    ) as error:
+        sanity_check.validate_query(f'(http_title:"login - cyberpanel" OR {term})')
+    assert term.partition(":")[0] in str(error.value)
+    sanity_check.validate_query('nse.body.lk:"name:  example" OR http_title:"a - b"')
+
+
 def test_scanner_engine_is_exact_and_observed_service_is_supported():
     """Keep scanner provenance and observed services aligned with Island."""
     sanity_check.validate_query("engine:masscan AND service:ftp OR engine:nmap")
