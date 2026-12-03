@@ -1,0 +1,10 @@
+name: vnc
+description: Detect VNC from the RFB version greeting in a port banner.
+uuid: b841d461-c734-4a3c-9cb6-9b1691cc893d
+query: 'banner.bg:"RFB 0"'
+tags:
+- proto:vnc
+- type:remote-access
+references:
+- https://www.rfc-editor.org/rfc/rfc6143.html#section-7.1.1
+version: 20261203T091720Z
