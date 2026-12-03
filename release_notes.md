@@ -1,6 +1,6 @@
 # Release notes
 
-- Add ten HTTP product detections from OpenTechalyzer leads with confirmed passive response markers: DataDome, Sitecore, Mintlify, GitBook, Railway, Bunny CDN, VTEX, Render, DigitalOcean App Platform, and KeyCDN (issue #571).
+- Add eleven HTTP product detections from OpenTechalyzer leads with confirmed passive response markers: DataDome, Sitecore, Mintlify, GitBook, Railway, Bunny CDN, VTEX, Render, DigitalOcean App Platform, KeyCDN, and BigCommerce (issue #571).
 
 - Add ten HTTP product detections from Rapid7 Recog leads confirmed in passive observations: Control Web Panel, CloudPanel, Mastodon, Phabricator, mongo-express, qdPM, Bugzilla, Bitbucket, N-central, and dotCMS (issue #570).
 

@@ -1,0 +1,14 @@
+name: bigcommerce
+description: Detect BigCommerce ecommerce storefront
+uuid: 9f788a39-b4cc-5e6b-b0e2-90e4d2c2a439
+query: http_cookiename:SHOP_SESSION_TOKEN
+tags:
+- proto:http
+- product:bigcommerce
+- vendor:bigcommerce
+- type:ecommerce
+references:
+- https://www.bigcommerce.com/
+- https://docs.bigcommerce.com/developer/learn/courses/composable-core/customer/login-context
+- https://github.com/Houseofmvps/opentechalyzer/blob/a3d30e479c91c06732ef88867d69b7feef8f3f35/src/fingerprints/platforms.ts
+version: 20261203T122447Z
