@@ -1,5 +1,7 @@
 # Release notes
 
+- Add passive banner detection for rsync, SNPP, Redis-compatible protocol, and the OpenVPN management interface from the Fingerprintx service review (issue #573).
+
 - Add nine HTTP product detections from HTTP Archive's Wappalyzer fork and extend Sails with its observed session cookie (issue #572).
 
 - Add eleven HTTP product detections from OpenTechalyzer leads with confirmed passive response markers: DataDome, Sitecore, Mintlify, GitBook, Railway, Bunny CDN, VTEX, Render, DigitalOcean App Platform, KeyCDN, and BigCommerce (issue #571).

@@ -1,0 +1,11 @@
+name: snpp
+description: Detect Simple Network Paging Protocol greeting
+uuid: ff484fba-8b41-52dc-9afc-8c73ac46d07a
+query: 'banner.bg:220 AND banner.lk:SNPP'
+tags:
+- proto:snpp
+- type:paging
+references:
+- https://www.rfc-editor.org/rfc/rfc1861
+- https://github.com/praetorian-inc/fingerprintx/blob/48019490954a735898405a4aa304067a18d8ee7b/pkg/plugins/services/snpp/snpp.go
+version: 20261203T144144Z

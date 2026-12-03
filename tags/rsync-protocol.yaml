@@ -1,0 +1,11 @@
+name: rsync-protocol
+description: Detect rsync daemon protocol greeting
+uuid: 9c182abf-8d2f-5081-8eea-577faeaf8306
+query: 'banner.bg:"@RSYNCD:"'
+tags:
+- proto:rsync
+- type:file-transfer
+references:
+- https://rsync.samba.org/
+- https://github.com/praetorian-inc/fingerprintx/blob/48019490954a735898405a4aa304067a18d8ee7b/pkg/plugins/services/rsync/rsync.go
+version: 20261203T144144Z

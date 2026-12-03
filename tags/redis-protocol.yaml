@@ -1,0 +1,11 @@
+name: redis-protocol
+description: Detect Redis-compatible protocol authentication response
+uuid: 1cad352c-a06c-5bd1-a43d-d1ae65b740c3
+query: 'banner.bg:"-NOAUTH" OR banner.lk:"NOAUTH Authentication required"'
+tags:
+- proto:redis
+- type:database
+references:
+- https://redis.io/docs/latest/develop/reference/protocol-spec/
+- https://github.com/praetorian-inc/fingerprintx/blob/48019490954a735898405a4aa304067a18d8ee7b/pkg/plugins/services/redis/redis.go
+version: 20261203T144144Z

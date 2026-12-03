@@ -1,0 +1,13 @@
+name: openvpn-management
+description: Detect OpenVPN management interface
+uuid: 832572dc-c1b0-5aef-ba1d-add34d3cff73
+query: 'banner.bg:">INFO:OpenVPN Management Interface"'
+tags:
+- proto:openvpn-management
+- product:openvpn
+- vendor:openvpn
+- type:vpn
+references:
+- https://openvpn.net/community-docs/controlling-a-running-openvpn-process/
+- https://github.com/praetorian-inc/fingerprintx/blob/48019490954a735898405a4aa304067a18d8ee7b/pkg/plugins/services/openvpn/openvpn.go
+version: 20261203T144144Z
