@@ -1,0 +1,13 @@
+name: wake
+description: Detect Wake ecommerce platform
+uuid: bb1f50d2-3016-5f9a-a614-d85ef8b37f80
+query: http_headval:x-powered-by:Wake
+tags:
+- proto:http
+- product:wake
+- vendor:wake
+- type:ecommerce
+references:
+- https://wake.tech/
+- https://github.com/HTTPArchive/wappalyzer/blob/80f13e1d078b1b93dd52a8a4a320a1d26f1a8845/src/technologies/w.json
+version: 20261203T143423Z

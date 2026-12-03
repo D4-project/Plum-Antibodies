@@ -1,0 +1,14 @@
+name: mage-os
+description: Detect Mage-OS ecommerce platform
+uuid: d6a6c2b7-1aa0-5806-9625-b84de56b2843
+query: http_headval:x-dist:Mage-OS
+tags:
+- proto:http
+- product:mage-os
+- vendor:mage-os
+- type:ecommerce
+- lang:php
+references:
+- https://mage-os.org/
+- https://github.com/HTTPArchive/wappalyzer/blob/80f13e1d078b1b93dd52a8a4a320a1d26f1a8845/src/technologies/m.json
+version: 20261203T143423Z

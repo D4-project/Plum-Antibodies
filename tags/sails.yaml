@@ -1,9 +1,13 @@
 name: sails
 description: Detect Sails
 uuid: 6a62d05f-92b0-5aec-b3ef-7e23a88e5fed
-query: http_favicon_mmhash:552597979
+query: 'http_favicon_mmhash:552597979 OR http_cookiename:sails.sid'
 tags:
 - proto:http
 - product:sails
 - vendor:sails
-version: 20260918T053418Z
+- type:framework
+references:
+- https://sailsjs.org/
+- https://github.com/HTTPArchive/wappalyzer/blob/80f13e1d078b1b93dd52a8a4a320a1d26f1a8845/src/technologies/s.json
+version: 20261203T143423Z

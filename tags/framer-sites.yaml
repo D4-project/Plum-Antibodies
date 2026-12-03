@@ -1,0 +1,13 @@
+name: framer-sites
+description: Detect Framer Sites website builder
+uuid: b33cd300-a746-5784-8aef-d8814b9011de
+query: http_server.bg:Framer/
+tags:
+- proto:http
+- product:framer-sites
+- vendor:framer
+- type:cms
+references:
+- https://www.framer.com/
+- https://github.com/HTTPArchive/wappalyzer/blob/80f13e1d078b1b93dd52a8a4a320a1d26f1a8845/src/technologies/f.json
+version: 20261203T143423Z

@@ -1,0 +1,15 @@
+name: super-page-cache
+description: Detect Super Page Cache WordPress plugin
+uuid: f302d4b4-c6e9-5773-95b2-835c1c2c66a3
+query: 'http_header:x-wp-cf-super-cache-active OR http_header:x-wp-spc-disk-cache'
+tags:
+- proto:http
+- product:super-page-cache
+- product:wordpress
+- vendor:themeisle
+- type:plugin
+- lang:php
+references:
+- https://themeisle.com/plugins/super-page-cache-pro/
+- https://github.com/HTTPArchive/wappalyzer/blob/80f13e1d078b1b93dd52a8a4a320a1d26f1a8845/src/technologies/s.json
+version: 20261203T143423Z

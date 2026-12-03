@@ -1,0 +1,13 @@
+name: plentyone-shop
+description: Detect PlentyONE Shop ecommerce platform
+uuid: 1675f94c-abe7-500c-90b4-baf67a1e3229
+query: 'http_headval:x-plenty-shop:"PlentyONE Shop"'
+tags:
+- proto:http
+- product:plentyone-shop
+- vendor:plentyone
+- type:ecommerce
+references:
+- https://www.plentyone.com/product/online-shop
+- https://github.com/HTTPArchive/wappalyzer/blob/80f13e1d078b1b93dd52a8a4a320a1d26f1a8845/src/technologies/p.json
+version: 20261203T143423Z
