@@ -1,0 +1,7 @@
+name: tlspqc
+description: Detect a completed post-quantum TLS handshake reported by cypher-audit
+uuid: d93b7d6c-dadf-469d-80d2-5a3c853579f0
+query: 'nse.body:cypher-audit.bg:"Post-Quantum Cryptography: True"'
+tags:
+- proto:tlspqc
+version: 20261203T130417Z
