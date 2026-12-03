@@ -1,0 +1,13 @@
+name: topsec-vpn
+description: Detect Topsec VPN web portal
+uuid: 572ea73b-e6d3-5357-8625-688bbeab32ab
+query: 'http_cookiename:topsecsvportalname OR http_cookiename:topsecsvportalstyle'
+tags:
+- proto:http
+- product:topsec-vpn
+- vendor:topsec
+- type:vpn
+references:
+- https://topsec.toast.com.cn/product/view/118
+- https://github.com/EdgeSecurityTeam/EHole/blob/9a91e0b3372537681d1b88a31cfab3d00620c1e5/finger.json
+version: 20261203T153057Z

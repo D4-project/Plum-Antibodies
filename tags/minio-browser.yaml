@@ -1,0 +1,13 @@
+name: minio-browser
+description: Detect MinIO Browser storage interface
+uuid: 7e97f0f3-1ae2-52c0-927a-910af73bd46c
+query: 'http_title:"MinIO Browser"'
+tags:
+- proto:http
+- product:minio
+- vendor:minio
+- type:storage
+references:
+- https://min.io/
+- https://github.com/EdgeSecurityTeam/EHole/blob/9a91e0b3372537681d1b88a31cfab3d00620c1e5/finger.json
+version: 20261203T153057Z

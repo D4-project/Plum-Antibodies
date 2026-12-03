@@ -1,5 +1,7 @@
 # Release notes
 
+- Add nine HTTP product detections from EHole leads with passive evidence, and extend Nexus Repository Manager, Airflow, Prometheus, and Fisheye/Crucible with confirmed alternatives (issue #574).
+
 - Add passive banner detection for rsync, SNPP, Redis-compatible protocol, and the OpenVPN management interface from the Fingerprintx service review (issue #573).
 
 - Add nine HTTP product detections from HTTP Archive's Wappalyzer fork and extend Sails with its observed session cookie (issue #572).

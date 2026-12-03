@@ -1,0 +1,14 @@
+name: bonobo-git-server
+description: Detect Bonobo Git Server interface
+uuid: a59c7647-10ed-52c6-b827-8e57be3e49ed
+query: 'http_favicon_mmhash:-219625874 OR http_title:"Sign In :: Bonobo Git Server"'
+tags:
+- proto:http
+- product:bonobo-git-server
+- vendor:bonobo-git-server
+- type:collaboration
+- lang:asp
+references:
+- https://github.com/jakubgarfield/Bonobo-Git-Server
+- https://github.com/EdgeSecurityTeam/EHole/blob/9a91e0b3372537681d1b88a31cfab3d00620c1e5/finger.json
+version: 20261203T153057Z

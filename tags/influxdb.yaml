@@ -1,0 +1,13 @@
+name: influxdb
+description: Detect InfluxDB HTTP API
+uuid: fbad8479-f247-507b-828b-687d49173135
+query: 'http_header:x-influxdb-build OR http_header:x-influxdb-version'
+tags:
+- proto:http
+- product:influxdb
+- vendor:influxdata
+- type:database
+references:
+- https://www.influxdata.com/products/influxdb/
+- https://github.com/EdgeSecurityTeam/EHole/blob/9a91e0b3372537681d1b88a31cfab3d00620c1e5/finger.json
+version: 20261203T153057Z

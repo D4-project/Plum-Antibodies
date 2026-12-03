@@ -1,0 +1,15 @@
+name: zentao
+description: Detect ZenTao project management interface
+uuid: 06941df5-1dc4-5e67-8dd7-1794f0b2f5b1
+query: 'http_cookiename:zentaosid OR http_title.bg:"Welcome to zentao" OR http_title.bg:"Welcome to use zentao"'
+tags:
+- proto:http
+- product:zentao
+- vendor:easysoft
+- type:project-management
+- lang:php
+references:
+- https://www.zentao.pm/
+- https://github.com/easysoft/zentaopms
+- https://github.com/EdgeSecurityTeam/EHole/blob/9a91e0b3372537681d1b88a31cfab3d00620c1e5/finger.json
+version: 20261203T153057Z

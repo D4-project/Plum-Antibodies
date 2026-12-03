@@ -1,13 +1,14 @@
 name: atlassian-crucible-or-fis
 description: Detect Atlassian Crucible or Fisheye
 uuid: 53804f16-d301-5931-9b2c-a66b00ee487e
-query: http_favicon_md5:01FEBF7C2BD75CD15DAE3AA093D80552
+query: 'http_favicon_md5:01FEBF7C2BD75CD15DAE3AA093D80552 OR http_cookiename:FESESSIONID OR http_title.bg:"Log in to Fisheye and Crucible"'
 tags:
 - lang:java
 - proto:http
 - product:atlassian-crucible-or-fisheye
 - vendor:atlassian
+- type:collaboration
 references:
 - https://confluence.atlassian.com/fisheye/supported-platforms-960155252.html
 - https://www.atlassian.com/
-version: 20261117T132913Z
+version: 20261203T153057Z

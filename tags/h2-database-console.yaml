@@ -1,0 +1,14 @@
+name: h2-database-console
+description: Detect H2 Database Console
+uuid: f90cc812-c660-5f07-b61f-3d19293247b4
+query: 'http_favicon_mmhash:-525659379 OR http_title:"H2 Console"'
+tags:
+- proto:http
+- product:h2-database-console
+- vendor:h2database
+- type:database-management
+- lang:java
+references:
+- https://h2database.com/html/main.html
+- https://github.com/EdgeSecurityTeam/EHole/blob/9a91e0b3372537681d1b88a31cfab3d00620c1e5/finger.json
+version: 20261203T153057Z

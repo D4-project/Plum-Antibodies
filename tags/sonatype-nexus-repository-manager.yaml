@@ -1,7 +1,7 @@
 name: sonatype-nexus-repository
 description: Detect Sonatype Nexus Repository Manager
 uuid: b10e1049-3713-55e1-92f2-a3a931397573
-query: http_favicon_mmhash:-1546574541
+query: 'http_favicon_mmhash:-1546574541 OR http_favicon_mmhash:1323738809 OR http_title:"Nexus Repository Manager"'
 tags:
 - lang:java
 - proto:http
@@ -9,4 +9,4 @@ tags:
 - vendor:sonatype
 references:
 - https://help.sonatype.com/en/sonatype-nexus-repository-system-requirements.html
-version: 20261117T132913Z
+version: 20261203T153057Z

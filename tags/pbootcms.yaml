@@ -1,0 +1,14 @@
+name: pbootcms
+description: Detect PbootCMS content management system
+uuid: a80271e9-29b2-5264-8f48-a2e2ae56411b
+query: http_cookiename:PbootSystem
+tags:
+- proto:http
+- product:pbootcms
+- vendor:pbootcms
+- type:cms
+- lang:php
+references:
+- https://www.pbootcms.com/
+- https://github.com/EdgeSecurityTeam/EHole/blob/9a91e0b3372537681d1b88a31cfab3d00620c1e5/finger.json
+version: 20261203T153057Z

@@ -1,0 +1,14 @@
+name: empirecms
+description: Detect EmpireCMS content management system
+uuid: 48ebbd24-08dc-59a1-95ed-1dd52f8bcb72
+query: 'http_title.lk:"Powered by EmpireCMS"'
+tags:
+- proto:http
+- product:empirecms
+- vendor:empiresoft
+- type:cms
+- lang:php
+references:
+- https://www.phome.net/
+- https://github.com/EdgeSecurityTeam/EHole/blob/9a91e0b3372537681d1b88a31cfab3d00620c1e5/finger.json
+version: 20261203T153057Z
