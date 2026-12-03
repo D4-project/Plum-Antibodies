@@ -1,0 +1,13 @@
+name: datadome
+description: Detect DataDome bot protection
+uuid: 2a69d390-3575-5f90-9e97-6374eab89772
+query: 'http_cookiename:datadome OR http_server:DataDome'
+tags:
+- proto:http
+- product:datadome
+- vendor:datadome
+- type:bot-protection
+references:
+- https://datadome.co/
+- https://github.com/Houseofmvps/opentechalyzer/blob/a3d30e479c91c06732ef88867d69b7feef8f3f35/src/fingerprints/services.ts
+version: 20261203T122206Z

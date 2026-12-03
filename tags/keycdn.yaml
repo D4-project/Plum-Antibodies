@@ -1,0 +1,13 @@
+name: keycdn
+description: Detect KeyCDN proxy edge
+uuid: 2ac08cd4-b9b5-5a7c-b25d-7f310d53ec00
+query: http_server:keycdn-engine
+tags:
+- proto:http
+- product:keycdn
+- vendor:keycdn
+- type:proxy
+references:
+- https://www.keycdn.com/
+- https://github.com/Houseofmvps/opentechalyzer/blob/a3d30e479c91c06732ef88867d69b7feef8f3f35/src/fingerprints/infrastructure.ts
+version: 20261203T122206Z

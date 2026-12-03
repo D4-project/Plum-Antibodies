@@ -1,0 +1,13 @@
+name: railway
+description: Detect Railway application hosting edge
+uuid: 2b0b5331-3dd4-5c90-8121-8c7baaa37b68
+query: 'http_header:x-railway-request-id OR http_server.bg:railway-'
+tags:
+- proto:http
+- product:railway
+- vendor:railway
+- type:paas
+references:
+- https://railway.app/
+- https://github.com/Houseofmvps/opentechalyzer/blob/a3d30e479c91c06732ef88867d69b7feef8f3f35/src/fingerprints/infrastructure.ts
+version: 20261203T122206Z

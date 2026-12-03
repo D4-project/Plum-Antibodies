@@ -1,0 +1,13 @@
+name: bunny-cdn
+description: Detect Bunny CDN edge
+uuid: 81749c69-9ba8-5da8-b90e-d62631b75be6
+query: 'http_server.bg:BunnyCDN OR http_header:cdn-pullzone'
+tags:
+- proto:http
+- product:bunny-cdn
+- vendor:bunny-net
+- type:proxy
+references:
+- https://bunny.net/
+- https://github.com/Houseofmvps/opentechalyzer/blob/a3d30e479c91c06732ef88867d69b7feef8f3f35/src/fingerprints/infrastructure.ts
+version: 20261203T122206Z

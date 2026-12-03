@@ -1,0 +1,13 @@
+name: digitalocean-app-platform
+description: Detect DigitalOcean App Platform hosting edge
+uuid: 96c3b98c-919c-598a-9254-9912fa636f39
+query: http_header:x-do-app-origin
+tags:
+- proto:http
+- product:digitalocean-app-platform
+- vendor:digitalocean
+- type:paas
+references:
+- https://www.digitalocean.com/products/app-platform
+- https://github.com/Houseofmvps/opentechalyzer/blob/a3d30e479c91c06732ef88867d69b7feef8f3f35/src/fingerprints/infrastructure.ts
+version: 20261203T122206Z

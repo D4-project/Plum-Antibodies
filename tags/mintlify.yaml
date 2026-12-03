@@ -1,0 +1,13 @@
+name: mintlify
+description: Detect Mintlify documentation site
+uuid: a5258825-2b8a-5d20-b0ce-7b508fe22379
+query: http_header:x-mintlify-client-version
+tags:
+- proto:http
+- product:mintlify
+- vendor:mintlify
+- type:documentation
+references:
+- https://mintlify.com/
+- https://github.com/Houseofmvps/opentechalyzer/blob/a3d30e479c91c06732ef88867d69b7feef8f3f35/src/fingerprints/platforms.ts
+version: 20261203T122206Z
