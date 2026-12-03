@@ -1,0 +1,14 @@
+name: bitbucket
+description: Detect Atlassian Bitbucket server
+uuid: 27b707fa-9ba7-516c-8e7f-04aca543d6d5
+query: 'http_cookiename:BITBUCKETSESSIONID OR http_title:"Setup - Bitbucket"'
+tags:
+- proto:http
+- product:bitbucket
+- vendor:atlassian
+- type:collaboration
+- lang:java
+references:
+- https://www.atlassian.com/software/bitbucket/enterprise
+- https://github.com/rapid7/recog/blob/f1191e24332c51d6a3d98457f64fba8dec340784/xml/http_cookies.xml
+version: 20261203T121031Z

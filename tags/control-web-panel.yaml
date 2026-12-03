@@ -1,0 +1,13 @@
+name: control-web-panel
+description: Detect Control Web Panel hosting panel
+uuid: f5441ef3-51d9-5788-bfac-c8613c7673c1
+query: 'http_server:cwpsrv OR http_cookiename.bg:cwpsrv- OR http_title:"CWP | User" OR http_title:"Login | Control WebPanel"'
+tags:
+- proto:http
+- product:control-web-panel
+- vendor:control-web-panel
+- type:hosting-panel
+references:
+- https://control-webpanel.com/
+- https://github.com/rapid7/recog/blob/f1191e24332c51d6a3d98457f64fba8dec340784/xml/http_cookies.xml
+version: 20261203T121031Z

@@ -1,0 +1,13 @@
+name: n-central
+description: Detect N-able N-central monitoring interface
+uuid: 18eb7045-8c2c-50f7-9b33-d12c7c09dc7d
+query: 'http_cookiename:ncentral_version OR http_title:"N-able N-central Remote Monitoring & Management Solution"'
+tags:
+- proto:http
+- product:n-central
+- vendor:n-able
+- type:monitoring
+references:
+- https://documentation.n-able.com/N-central/userguide/Content/Introduction-GettingStarted/GetStarted_Home.htm
+- https://github.com/rapid7/recog/blob/f1191e24332c51d6a3d98457f64fba8dec340784/xml/http_cookies.xml
+version: 20261203T121031Z

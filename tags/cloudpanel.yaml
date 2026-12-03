@@ -1,0 +1,13 @@
+name: cloudpanel
+description: Detect CloudPanel hosting panel
+uuid: b3b03b01-d241-5bfe-81ff-2bc38aeddc50
+query: 'http_cookiename:cloudpanel OR http_title:"CloudPanel | Log In"'
+tags:
+- proto:http
+- product:cloudpanel
+- vendor:cloudpanel
+- type:hosting-panel
+references:
+- https://www.cloudpanel.io/
+- https://github.com/rapid7/recog/blob/f1191e24332c51d6a3d98457f64fba8dec340784/xml/http_cookies.xml
+version: 20261203T121031Z

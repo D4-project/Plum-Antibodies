@@ -1,5 +1,7 @@
 # Release notes
 
+- Add ten HTTP product detections from Rapid7 Recog leads confirmed in passive observations: Control Web Panel, CloudPanel, Mastodon, Phabricator, mongo-express, qdPM, Bugzilla, Bitbucket, N-central, and dotCMS (issue #570).
+
 - Add seven WebAppAnalyzer HTTP product detections and extend the existing Ghost and Backdrop CMS rules. (issue #569).
 
 - Add nine HTTP product detections from Nuclei Technologies with confirmed response headers or page titles. (issue #568).

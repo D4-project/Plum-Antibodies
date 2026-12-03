@@ -1,0 +1,14 @@
+name: phabricator
+description: Detect Phabricator collaboration server
+uuid: 7e06f47c-ede0-5a3a-9be2-1cf4222e3130
+query: 'http_cookiename:phsid OR http_title:"Login to Phabricator"'
+tags:
+- proto:http
+- product:phabricator
+- vendor:phacility
+- type:collaboration
+- lang:php
+references:
+- https://github.com/phacility/phabricator
+- https://github.com/rapid7/recog/blob/f1191e24332c51d6a3d98457f64fba8dec340784/xml/http_cookies.xml
+version: 20261203T121031Z

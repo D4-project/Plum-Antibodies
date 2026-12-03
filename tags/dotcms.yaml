@@ -1,0 +1,14 @@
+name: dotcms
+description: Detect dotCMS content management system
+uuid: 0308459f-d5ec-5260-a67c-d33d9d364175
+query: 'http_cookiename:dmid AND http_cookiename:opvc'
+tags:
+- proto:http
+- product:dotcms
+- vendor:dotcms
+- type:cms
+- lang:java
+references:
+- https://www.dotcms.com/
+- https://github.com/rapid7/recog/blob/f1191e24332c51d6a3d98457f64fba8dec340784/xml/http_cookies.xml
+version: 20261203T121031Z

@@ -1,0 +1,14 @@
+name: qdpm
+description: Detect qdPM project management interface
+uuid: dcca5b6b-2114-585e-b1ca-e4cc5c20d73c
+query: http_cookiename:qdPM8
+tags:
+- proto:http
+- product:qdpm
+- vendor:qdpm
+- type:project-management
+- lang:php
+references:
+- https://sourceforge.net/projects/qdpm/
+- https://github.com/rapid7/recog/blob/f1191e24332c51d6a3d98457f64fba8dec340784/xml/http_cookies.xml
+version: 20261203T121031Z
