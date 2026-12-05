@@ -10,6 +10,8 @@ query: http_favicon_md5:B231AD66A2A9B0EB06F72C4C88973039 OR http_favicon_md5:D5F
   OR http_favicon_sha256:6bdb369337ac2496761c6f063bffea0aa6a91d4662279c399071a468251f51f0
   OR http_favicon_path.bg:"/wp-content/themes"
   OR http_favicon_path.lk:"/wp-content/uploads"
+  OR http_headval:link.lk:"https://api.w.org/"
+  OR (http_headval:x-pingback.lk:"/xmlrpc.php" AND http_headval:link.lk:"/wp-json/")
 tags:
 - proto:http
 - lang:php
@@ -18,4 +20,4 @@ tags:
 - vendor:wordpress
 references:
 - https://wordpress.org/
-version: 20261024T083301Z
+version: 20261205T223939Z
