@@ -1,0 +1,13 @@
+name: manageengine-endpoint
+description: Detect ManageEngine Endpoint Central (formerly Desktop Central) from paired session and CSRF cookies
+uuid: 97bc52b0-e81c-403c-9764-4cc9ba91c3b7
+query: http_cookiename:UEMJSESSIONID AND http_cookiename:dccookcsr
+tags:
+- proto:http
+- product:manageengine-endpoint-central
+- vendor:zoho
+- type:systems-management
+references:
+- https://www.manageengine.com/products/desktop-central/
+- https://www.rapid7.com/blog/post/ra-cve-2021-44515-analysis/
+version: 20261205T224219Z
