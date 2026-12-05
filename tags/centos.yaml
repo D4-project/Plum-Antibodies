@@ -1,0 +1,15 @@
+name: centos
+description: >-
+  Detect the default Apache HTTP Server test page distributed by CentOS
+  from its full HTTP title.
+uuid: e10dd002-9913-4358-b05b-7459e8f99a29
+query: 'http_title:"Apache HTTP Server Test Page powered by CentOS"'
+tags:
+- product:centos
+- vendor:centos
+- type:linux
+- proto:http
+- vuln:default_page
+references:
+- https://wiki.centos.org/FAQ%282f%29General.html
+version: 20261205T235448Z
