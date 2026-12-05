@@ -5,7 +5,7 @@ query: >-
   http_title.lk:"-&nbsp;synology&nbsp;"
   OR http_title:"hello! welcome to synology web station!"
   OR http_title:"hallo! herzlich willkommen bei synology web station!"
-  OR x509_issuer:"synology inc. ca"
+  OR x509_issuer_cn:"synology inc. ca"
   OR x509_issuer:"cn=synology inc. ca, o=synology inc., l=taipel, c=tw"
   OR x509_issuer:"cn=synology inc. ca, o=synology inc., l=taipei, c=tw"
   OR x509_issuer:"cn=synology inc. ca, ou=certificate authority, o=synology inc., l=taipei, st=taiwan, c=tw, emailaddress=product@synology.com"
@@ -19,4 +19,4 @@ tags:
 references:
 - https://www.synology.com/
 - https://www.synology.com/en-global/dsm/7.2/software_spec/dsm
-version: 20261201T085819Z
+version: 20261205T232539Z
