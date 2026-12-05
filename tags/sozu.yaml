@@ -1,0 +1,15 @@
+name: sozu
+description: Detect the Sōzu HTTP reverse proxy from its Sozu-Id response header
+uuid: b31b58db-35ce-4f6e-b8f0-6370593344d0
+query: >-
+  http_header:sozu-id OR
+  banner.bg:"HTTP/" AND banner.lk:"Sozu-Id:"
+tags:
+- proto:http
+- product:sozu
+- vendor:clever-cloud
+- type:proxy
+references:
+- https://www.sozu.io/
+- https://github.com/sozu-proxy/sozu/blob/94080a358a7e5b0af38d4193628d27c5beaab723/lib/src/protocol/kawa_h1/editor.rs#L975-L980
+version: 20261205T192221Z
