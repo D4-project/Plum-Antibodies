@@ -1,0 +1,12 @@
+name: rfc-9325
+description: >-
+  Detect endpoints where none of the cipher suites observed for a particular
+  protocol version provides forward secrecy. Later compromise of the long-term
+  key can expose previously recorded sessions. RFC 9325 recommends forward secrecy.
+uuid: 3f5c7030-d936-46bc-ae74-24469d06c5e2
+query: 'nse.body:cipher-audit.lk:"Forward Secrecy not supported by any cipher"'
+tags:
+- vuln:rfc-9325
+references:
+- https://www.rfc-editor.org/rfc/rfc9325.html#section-7.3
+version: 20261205T220221Z

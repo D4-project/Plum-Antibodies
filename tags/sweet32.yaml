@@ -1,10 +1,16 @@
 name: sweet32
-description: Detect TLS endpoints where cipher-audit reports 3DES exposure to SWEET32
+description: >-
+  Detect TLS endpoints that accept DES or 3DES cipher suites. Their 64-bit
+  blocks can repeat in long sessions under the same key, exposing encrypted
+  traffic to SWEET32 (CVE-2016-2183).
 uuid: 8588614b-073b-4eb9-8a5c-640f839ebadc
-query: 'nse.body:cipher-audit.lk:"64-bit block cipher 3DES vulnerable to SWEET32 attack"'
+query: >-
+  nse.body:cipher-audit.lk:"64-bit block cipher 3DES vulnerable to SWEET32 attack"
+  OR nse.body:cipher-audit.lk:"64-bit block cipher DES vulnerable to SWEET32 attack"
 tags:
 - vuln:cve-2016-2183
 references:
 - https://sweet32.info/
+- https://nvd.nist.gov/vuln/detail/CVE-2016-2183
 - https://nmap.org/nsedoc/scripts/ssl-enum-ciphers.html
-version: 20261205T215239Z
+version: 20261205T220221Z

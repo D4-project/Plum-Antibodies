@@ -1,0 +1,12 @@
+name: rfc-6151
+description: >-
+  Detect endpoints that accept a cipher suite using MD5 for message integrity.
+  The warning concerns the MAC on protocol records. RFC 6151 advises against
+  HMAC-MD5 in new protocol designs.
+uuid: 438ca518-d2b3-4ebf-b3d6-0f8269a87d58
+query: 'nse.body:cipher-audit.lk:"Ciphersuite uses MD5 for message integrity"'
+tags:
+- vuln:rfc-6151
+references:
+- https://www.rfc-editor.org/rfc/rfc6151.html
+version: 20261205T220221Z
