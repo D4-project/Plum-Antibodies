@@ -1,0 +1,17 @@
+name: centos-tls
+description: >-
+  Detect HTTPS endpoints with an indexed TLS certificate issuer and a
+  CentOS or CentOS Stream marker in the HTTP Server header.
+uuid: cdbf8f28-4aac-4371-a0b8-e58390b4c61b
+query: >-
+  http_server.lk:"(CentOS)" AND x509_issuer.lk:"="
+  OR http_server.lk:"(CentOS Stream)" AND x509_issuer.lk:"="
+tags:
+- proto:tls
+- product:centos
+- vendor:centos
+- type:linux
+references:
+- https://www.centos.org/
+- https://httpd.apache.org/docs/2.4/mod/core.html#servertokens
+version: 20261206T105201Z

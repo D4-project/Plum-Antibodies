@@ -1,0 +1,17 @@
+name: control-web-panel-tls
+description: >-
+  Detect Control Web Panel from its TLS certificate. Both the subject and
+  issuer identify CentOS Web Panel as their organizational unit and organization.
+uuid: 305ecfad-44b6-4b1a-9a4f-ae7e71e25759
+query: >-
+  x509_subject.lk:", OU=CentOS Web Panel, O=CentOS Web Panel,"
+  AND x509_issuer.lk:", OU=CentOS Web Panel, O=CentOS Web Panel,"
+tags:
+- proto:tls
+- product:control-web-panel
+- vendor:control-web-panel
+- type:hosting-panel
+references:
+- https://control-webpanel.com/
+- https://control-webpanel.com/installation-instructions
+version: 20261206T092930Z
