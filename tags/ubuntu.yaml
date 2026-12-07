@@ -1,8 +1,13 @@
 name: ubuntu
-description: Detect Ubuntu
+description: Detect Ubuntu from SSH or SMTP banners, X-Powered-By, or Apache mod_status
 uuid: 3b2a5074-2d3c-534b-a7b8-7e576d7745a7
-query: banner.bg:ssh-2.0-openssh AND banner.lk:ubuntu OR http_headval:x-powered-by.lk:ubuntu OR banner.lk:esmtp AND banner.lk:"(ubuntu)"
+query: >-
+  banner.bg:ssh-2.0-openssh AND banner.lk:ubuntu
+  OR http_headval:x-powered-by.lk:ubuntu
+  OR banner.lk:esmtp AND banner.lk:"(ubuntu)"
+  OR nse.body:http-apache-server-status.lk:"Server Version: Apache/"
+  AND nse.body:http-apache-server-status.lk:"(Ubuntu)"
 tags:
 - vendor:ubuntu
 - product:ubuntu
-version: 20260918T053418Z
+version: 20261207T122132Z
