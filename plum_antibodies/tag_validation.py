@@ -3,10 +3,24 @@
 import re
 
 TAG_RE = re.compile(r"^[a-z][a-z0-9_-]*:[a-z0-9!._:/-]*$")
+MAX_WEB_SERVER_NAME_LENGTH = 25
 
 
 class TagValidationError(ValueError):
     """Raised when a tag cannot be normalized to a valid stored tag value."""
+
+
+def validate_web_server_names(tags):
+    """Reject oversized product names in the normalized output of a web server rule."""
+    if "type:webserver" in tags:
+        for tag in tags:
+            if (
+                tag.startswith("product:")
+                and len(tag) - len("product:") > MAX_WEB_SERVER_NAME_LENGTH
+            ):
+                raise TagValidationError(
+                    f"Web server product names must be at most {MAX_WEB_SERVER_NAME_LENGTH} characters"
+                )
 
 
 def validate_tag(raw_tag):

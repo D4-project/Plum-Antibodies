@@ -95,6 +95,21 @@ def test_normalize_tags_collapses_matching_rule_duplicates():
     assert sanity_check.normalize_tags(["proto:ssh", "PROTO:SSH"]) == ["proto:ssh"]
 
 
+def test_web_server_product_name_limit_only_applies_to_web_server_rules():
+    """Lint normalized web server product names up to 25 characters."""
+    at_limit = "product:" + "a" * 25
+    assert sanity_check.normalize_tags([at_limit, "TYPE:WEBSERVER"]) == [
+        at_limit,
+        "type:webserver",
+    ]
+    with pytest.raises(sanity_check.RuleError, match="at most 25"):
+        sanity_check.normalize_tags([at_limit + "b", "TYPE:WEBSERVER"])
+    assert sanity_check.normalize_tags([at_limit + "b", "type:cms"]) == [
+        at_limit + "b",
+        "type:cms",
+    ]
+
+
 @pytest.mark.parametrize("tag", ["product", "product:bad tag", ":nginx"])
 def test_invalid_tag_syntax_is_rejected(tag):
     """Reject tag values outside the shared tag syntax."""

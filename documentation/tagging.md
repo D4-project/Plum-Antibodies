@@ -54,7 +54,8 @@ Plum-Island replaces an existing database rule only when YAML version is newer. 
 ## Web server classification
 
 Rules that identify an HTTP server implementation carry `type:webserver` and
-one canonical `product:*` tag. CMS, CDN, and proxy rules do not gain this type
+one canonical `product:*` tag. Its value after `product:` may contain at most
+25 characters. CMS, CDN, and proxy rules do not gain this type
 solely because they answer over HTTP. Plum Island can read active imported rule
 rows to derive the web-server product catalogue without a hard-coded product
 list. A scan document may still have several `type:*` and `product:*` tags from
