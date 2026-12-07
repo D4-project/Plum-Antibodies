@@ -19,7 +19,6 @@ from plum_antibodies import (  # pylint: disable=wrong-import-position
     TagValidationError,
     validate_tags,
     validate_term_whitespace,
-    validate_web_server_names,
 )
 
 try:
@@ -275,9 +274,7 @@ def validate_query(query: object) -> None:
 def normalize_tags(raw_tags: object) -> list[str]:
     """Normalize rule tags through the shared public validation library."""
     try:
-        tags = validate_tags(raw_tags)
-        validate_web_server_names(tags)
-        return tags
+        return validate_tags(raw_tags)
     except TagValidationError as error:
         raise RuleError(str(error)) from error
 
