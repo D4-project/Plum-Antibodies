@@ -1,0 +1,13 @@
+name: almalinux
+description: Detect AlmaLinux from Apache mod_status server signatures
+uuid: 662b97a7-c080-4eca-a86c-af86e6456633
+query: >-
+  nse.body:http-apache-server-status.lk:"Server Version: Apache/"
+  AND nse.body:http-apache-server-status.lk:"(AlmaLinux)"
+tags:
+- vendor:almalinux
+- product:almalinux
+- type:linux
+references:
+- https://almalinux.org/
+version: 20261207T132803Z

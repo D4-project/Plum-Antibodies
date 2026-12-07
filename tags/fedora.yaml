@@ -1,0 +1,13 @@
+name: fedora
+description: Detect Fedora Linux from Apache mod_status server signatures
+uuid: a4850b58-1848-4c00-b5f6-1c03d45039ef
+query: >-
+  nse.body:http-apache-server-status.lk:"Server Version: Apache/"
+  AND nse.body:http-apache-server-status.lk:"(Fedora Linux)"
+tags:
+- vendor:fedora
+- product:fedora
+- type:linux
+references:
+- https://fedoraproject.org/
+version: 20261207T132803Z

@@ -1,9 +1,16 @@
 name: debian
-description: Detect Debian
+description: Detect Debian from SSH, Dovecot, HTTP headers, or Apache mod_status
 uuid: d68bd172-a9b4-513d-94c2-ba7b9f87ad46
-query: banner.bg:ssh-2.0-openssh AND banner.lk:debian or banner.bg:"+OK Dovecot" AND
-  banner.lk:"(Debian)" OR http_server.lk:"(Debian)"
+query: >-
+  banner.bg:ssh-2.0-openssh AND banner.lk:debian
+  OR banner.bg:"+OK Dovecot" AND banner.lk:"(Debian)"
+  OR http_server.lk:"(Debian)"
+  OR nse.body:http-apache-server-status.lk:"Server Version: Apache/"
+  AND nse.body:http-apache-server-status.lk:"(Debian)"
 tags:
 - vendor:debian
 - product:debian
-version: 20261117T124040Z
+- type:linux
+references:
+- https://www.debian.org/
+version: 20261207T132803Z

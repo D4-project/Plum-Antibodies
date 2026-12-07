@@ -10,4 +10,7 @@ query: >-
 tags:
 - vendor:ubuntu
 - product:ubuntu
-version: 20261207T122132Z
+- type:linux
+references:
+- https://ubuntu.com/
+version: 20261207T132803Z
