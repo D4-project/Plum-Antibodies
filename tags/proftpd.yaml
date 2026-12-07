@@ -1,9 +1,9 @@
 name: proftpd
 description: Detect ProFTPD FTP server
 uuid: 99e7f9ca-43fc-5de1-81b4-05ac51789b02
-query: banner.bg:"220 proftpd" AND banner.lk:server
+query: banner.bg:"220 proftpd" AND banner.lk:server OR banner.bg:"220 serwer proftpd"
 tags:
 - proto:ftp
 - product:proftpd
 - vendor:proftpd
-version: 20261202T103102Z
+version: 20261207T094002Z
