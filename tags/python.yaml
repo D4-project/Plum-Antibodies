@@ -1,8 +1,11 @@
 name: python
-description: Detect Python Language
+description: Detect Python from the HTTP Server header or Apache mod_status NSE output
 uuid: b168cde0-d9cd-5775-9801-44b38a70e5cd
-query: http_server.lk:python/ OR http_server.lk:werkzeug/ OR http_server.bg:wisp-server-python
+query: >-
+  http_server.lk:python/ OR http_server.lk:werkzeug/ OR http_server.bg:wisp-server-python
+  OR nse.body:http-apache-server-status.lk:"Server Version: Apache/"
+  AND nse.body:http-apache-server-status.lk:"Python/"
 tags:
 - proto:http
 - lang:python
-version: 20260918T053418Z
+version: 20261207T121526Z
