@@ -1,7 +1,10 @@
 name: wix
-description: Detect Wix (CMS)
+description: Detect Wix CMS from its request ID header or Pepyaka server signature
 uuid: d073c409-c254-4002-a9c0-02844cc64403
-query: http_header:x-wix-request-id
+query: >-
+  http_header:x-wix-request-id
+  OR http_server:Pepyaka
+  OR http_server.bg:"Pepyaka/"
 tags:
 - proto:http
 - product:wix
@@ -9,4 +12,4 @@ tags:
 - vendor:wix
 references:
 - https://www.wix.com/
-version: 20261014T083057Z
+version: 20261208T155402Z
