@@ -1,7 +1,9 @@
 name: samba-enumeration
 description: Detect SMBv2 banners returned by Masscan
 uuid: 2f2c4735-cd1f-45a1-92e9-6d3d50cbf19a
-query: 'banner.bg:"SMBv2" AND engine:masscan'
+query: 'banner.bg:"SMBv2"'
 tags:
 - proto:samba
-version: 20261210T145243Z
+references:
+- https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-smb2/
+version: 20261210T145500Z
