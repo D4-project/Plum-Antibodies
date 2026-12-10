@@ -1,0 +1,7 @@
+name: samba-enumeration
+description: Detect SMBv2 banners returned by Masscan
+uuid: 2f2c4735-cd1f-45a1-92e9-6d3d50cbf19a
+query: 'banner.bg:"SMBv2" AND engine:masscan'
+tags:
+- proto:samba
+version: 20261210T145243Z
