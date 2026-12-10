@@ -1,0 +1,16 @@
+name: f5-bigip-apm
+description: Detect F5 BIG-IP Access Policy Manager from its HTTP cookies
+uuid: 4e1c9167-1fc0-45b9-aad2-3eafca878f24
+query: >-
+  http_cookiename:MRHSession
+  OR http_cookiename:LastMRH_Session
+  OR http_cookiename:MRHSHint
+tags:
+- proto:http
+- product:bigip-apm
+- vendor:f5
+references:
+- https://www.f5.com/products/big-ip-services/access-policy-manager
+- https://my.f5.com/manage/s/article/K52163551
+- https://my.f5.com/manage/s/article/K42052145
+version: 20261210T104943Z
