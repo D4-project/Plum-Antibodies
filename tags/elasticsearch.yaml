@@ -9,11 +9,11 @@ tags:
 - vendor:elastic
 - product:elasticsearch
 - type:search-engine
-- cpe:/a:elasticsearch:elasticsearch
+- cpe:a:elastic:elasticsearch
 references:
 - https://github.com/elastic/elasticsearch/blob/b769a697c7dde911916aa59e42c999776d0c344f/server/src/main/java/org/elasticsearch/rest/RestController.java#L92
 - https://github.com/elastic/elasticsearch/blob/b769a697c7dde911916aa59e42c999776d0c344f/server/src/main/java/org/elasticsearch/rest/RestController.java#L427
 - https://www.elastic.co/guide/en/elasticsearch/reference/8.19/configuring-stack-security.html
 - https://github.com/elastic/elasticsearch/blob/b769a697c7dde911916aa59e42c999776d0c344f/server/src/main/resources/config/favicon.ico
 - https://github.com/elastic/elasticsearch/blob/v2.4.6/core/src/main/resources/config/favicon.ico
-version: 20261214T143319Z
+version: 20261214T202237Z
