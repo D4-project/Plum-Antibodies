@@ -8,4 +8,5 @@ query: >-
 tags:
 - proto:http
 - lang:python
-version: 20261207T121526Z
+- cpe:/a:python:python
+version: 20261214T143319Z
