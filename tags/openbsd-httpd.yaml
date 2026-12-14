@@ -7,6 +7,7 @@ tags:
 - type:webserver
 - vendor:openbsd
 - product:openbsd-httpd
+- cpe:/a:openbsd:httpd
 references:
 - https://github.com/nmap/nmap/blob/7d19be12f357bbca02b43ba4041073a20e0b7df2/nmap-service-probes#L10849
-version: 20261124T175110Z
+version: 20261214T143319Z
