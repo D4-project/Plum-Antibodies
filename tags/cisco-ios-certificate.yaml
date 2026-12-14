@@ -7,7 +7,8 @@ tags:
 - proto:tls
 - vendor:cisco
 - product:ios
+- cpe:/o:cisco:ios
 references:
 - https://www.shodan.io/search?query=ssl.cert.subject.cn%3A%22IOS-Self-Signed-Certificate%22
 - https://www.cisco.com/
-version: 20261113T091946Z
+version: 20261214T143319Z
