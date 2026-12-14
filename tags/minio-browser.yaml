@@ -7,8 +7,7 @@ tags:
 - product:minio
 - vendor:minio
 - type:storage
-- cpe:/a:minio:minio
+- cpe:a:minio:minio
 references:
 - https://min.io/
-- https://github.com/EdgeSecurityTeam/EHole/blob/9a91e0b3372537681d1b88a31cfab3d00620c1e5/finger.json
-version: 20261214T143319Z
+version: 20261214T213757Z
