@@ -7,7 +7,7 @@ tags:
 - proto:http
 - product:niagara-web-server-tridium
 - vendor:niagara
-- cpe:/a:tridium:niagara
+- cpe:a:tridium:niagara
 references:
 - https://www.tridium.com/content/dam/tridium/en/documents/events/tri-tridiumtalk-upgrading-niagara-containers-en.pdf
-version: 20261214T143319Z
+version: 20261214T215814Z
