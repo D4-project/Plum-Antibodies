@@ -6,5 +6,5 @@ tags:
 - proto:http
 - product:ibm_domino
 - vendor:lotus
-- cpe:/a:ibm:lotus_domino_server
-version: 20261214T143319Z
+- cpe:a:ibm:lotus_domino
+version: 20261214T212426Z
