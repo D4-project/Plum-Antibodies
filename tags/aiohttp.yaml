@@ -8,6 +8,7 @@ tags:
 - vendor:aiohttp
 - product:aiohttp
 - lang:python
+- cpe:a:aiohttp:aiohttp
 references:
-- https://github.com/rapid7/recog/blob/f1191e24332c51d6a3d98457f64fba8dec340784/xml/http_servers.xml#L2621-L2628
-version: 20261202T103102Z
+- https://docs.aiohttp.org/en/stable/web_reference.html
+version: 20261214T190934Z
