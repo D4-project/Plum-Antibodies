@@ -9,7 +9,7 @@ tags:
 - product:jetty
 - lang:java
 - type:application-server
+- cpe:a:eclipse:jetty
 references:
-- https://github.com/rapid7/recog/blob/f1191e24332c51d6a3d98457f64fba8dec340784/xml/http_servers.xml#L1449-L1467
-- https://github.com/rapid7/recog/blob/f1191e24332c51d6a3d98457f64fba8dec340784/xml/http_servers.xml#L1480-L1489
-version: 20261124T175110Z
+- https://jetty.org/
+version: 20261214T210430Z
