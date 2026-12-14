@@ -9,8 +9,8 @@ tags:
 - type:cms
 - vendor:adobe
 - product:adobe-experience-manager
-- cpe:/a:adobe:adobe_experience_manager
+- cpe:a:adobe:experience_manager
 references:
 - https://experienceleague.adobe.com/en/docs/experience-manager-65/content/implementing/developing/devtools/developing-with-crxde-lite
 - https://experienceleague.adobe.com/en/docs/experience-manager-learn/foundation/development/set-up-a-local-aem-development-environment
-version: 20261214T143319Z
+version: 20261214T190834Z
