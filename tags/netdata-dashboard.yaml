@@ -6,5 +6,5 @@ tags:
 - proto:http
 - product:netdata-dashboard
 - vendor:netdata
-- cpe:/a:firehol:netdata
-version: 20261214T143319Z
+- cpe:a:netdata:netdata
+version: 20261214T215114Z
