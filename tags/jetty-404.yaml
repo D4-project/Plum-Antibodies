@@ -7,6 +7,7 @@ tags:
 - proto:http
 - product:jetty-404
 - vendor:jetty
+- cpe:/a:eclipse:jetty
 references:
 - https://jetty.org/
-version: 20261117T132913Z
+version: 20261214T143319Z
