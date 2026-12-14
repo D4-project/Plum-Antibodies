@@ -7,7 +7,7 @@ tags:
 - type:webserver
 - product:caddy
 - vendor:caddy
-- cpe:/a:matt_holt:caddy
+- cpe:a:caddyserver:caddy
 references:
 - https://caddyserver.com/docs/
-version: 20261214T143319Z
+version: 20261214T194514Z
