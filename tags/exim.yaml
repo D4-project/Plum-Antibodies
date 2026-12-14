@@ -6,6 +6,7 @@ tags:
 - proto:smtp
 - vendor:exim
 - product:exim
+- cpe:a:exim:exim
 references:
 - https://www.exim.org/
-version: 20260918T053418Z
+version: 20261214T202329Z
