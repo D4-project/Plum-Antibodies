@@ -7,7 +7,8 @@ tags:
 - vendor:apache
 - product:traffic-server
 - type:proxy
+- cpe:/a:apache:traffic_server
 references:
 - https://trafficserver.apache.org
 - https://github.com/nmap/nmap/blob/7d19be12f357bbca02b43ba4041073a20e0b7df2/nmap-service-probes#L11182
-version: 20261117T141738Z
+version: 20261214T143319Z
