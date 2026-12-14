@@ -9,8 +9,9 @@ tags:
 - product:mysql
 - vendor:mysql
 - type:database
+- cpe:/a:mysql:mysql
 references:
 - https://www.mysql.com/
 - https://github.com/mysql/mysql-server/blob/9fc8d60003b4eee32767c1e30942f222c3508c31/sql/auth/sql_authentication.cc#L1007
 - https://github.com/mysql/mysql-server/blob/9fc8d60003b4eee32767c1e30942f222c3508c31/sql/auth/sql_authentication.cc#L1728
-version: 20261117T155955Z
+version: 20261214T143319Z
