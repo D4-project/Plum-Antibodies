@@ -1,0 +1,10 @@
+name: moveit-transfer-http
+description: Detect MOVEit Transfer (DMZ) web interface using its documented DMZCookieTest or MIDMZLang cookie.
+uuid: c78796ee-6207-485d-abfa-227355c89e3f
+query: http_cookiename:DMZCookieTest OR http_cookiename:MIDMZLang
+tags:
+- product:moveit-transfer
+- vendor:moveit
+references:
+- https://community.progress.com/s/article/How-does-MOVEit-Transfer-DMZ-use-cookies-1307565969601
+version: 20261214T144543Z
