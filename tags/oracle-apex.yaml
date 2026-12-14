@@ -7,7 +7,8 @@ tags:
 - vendor:oracle
 - product:oracle-apex
 - type:framework
+- cpe:/a:oracle:apex
 references:
 - https://apex.oracle.com/
 - https://github.com/praetorian-inc/nerva/blob/a8e483323df3d3f885ef5c64264a6dbeba5b8d93/pkg/plugins/services/oracleords/oracleords.go
-version: 20261117T155737Z
+version: 20261214T143319Z
