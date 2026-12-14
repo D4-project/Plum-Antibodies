@@ -8,4 +8,5 @@ tags:
 - product:simplehttp
 - lang:python
 - vendor:python
-version: 20261124T175110Z
+- cpe:/a:python:simplehttpserver
+version: 20261214T143319Z
