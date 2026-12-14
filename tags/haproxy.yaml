@@ -7,8 +7,9 @@ tags:
 - vendor:haproxy
 - product:haproxy
 - type:slb
+- cpe:/a:haproxy:haproxy
 references:
 - https://github.com/haproxy/haproxy/blob/9c3a95c2c6485e46aeafd9a6a9975d5d00a14c1a/src/stats-html.c#L65
 - https://github.com/haproxy/haproxy/blob/9c3a95c2c6485e46aeafd9a6a9975d5d00a14c1a/src/stats-html.c#L217
 - https://github.com/rapid7/recog/blob/f1191e24332c51d6a3d98457f64fba8dec340784/xml/html_title.xml#L1829
-version: 20261202T103102Z
+version: 20261214T143319Z
