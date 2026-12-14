@@ -10,6 +10,7 @@ tags:
 - type:linux
 - proto:http
 - vuln:default_page
+- cpe:/o:centos:centos
 references:
 - https://wiki.centos.org/FAQ%282f%29General.html
-version: 20261205T235448Z
+version: 20261214T143319Z
