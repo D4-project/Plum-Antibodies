@@ -7,6 +7,7 @@ tags:
 - type:webserver
 - product:kestrel
 - vendor:microsoft
+- cpe:/a:microsoft:kestrel
 references:
 - https://learn.microsoft.com/en-us/aspnet/core/fundamentals/servers/kestrel
-version: 20261124T175110Z
+version: 20261214T143319Z
