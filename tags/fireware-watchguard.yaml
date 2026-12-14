@@ -6,5 +6,5 @@ tags:
 - proto:http
 - product:fireware-watchguard
 - vendor:fireware
-- cpe:/o:watchguard:fireware
-version: 20261214T143319Z
+- cpe:o:watchguard:fireware
+version: 20261214T202834Z
