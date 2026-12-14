@@ -6,7 +6,8 @@ tags:
 - proto:smtp
 - product:haraka
 - vendor:haraka
+- cpe:/a:matt_sergeant:haraka
 references:
 - https://haraka.github.io/
 - https://github.com/nmap/nmap/blob/d9965ad9db62968ff7ae4c932d29376b8af4e4b4/nmap-service-probes
-version: 20261202T184650Z
+version: 20261214T143319Z
