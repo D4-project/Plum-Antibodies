@@ -9,7 +9,7 @@ tags:
 - type:webserver
 - vendor:cherokee
 - product:cherokee
-- cpe:/a:cherokee-project:cherokee
+- cpe:a:cherokee-project:cherokee
 references:
 - https://cherokee-project.com/doc/config_general.html#server_tokens
-version: 20261214T143319Z
+version: 20261214T195158Z
