@@ -11,9 +11,7 @@ tags:
 - lang:java
 - product:tomcat
 - vendor:apache
+- cpe:a:apache:tomcat
 references:
 - https://tomcat.apache.org/
-- https://github.com/nmap/nmap/blob/7d19be12f357bbca02b43ba4041073a20e0b7df2/nmap-service-probes#L6990
-- https://github.com/nmap/nmap/blob/7d19be12f357bbca02b43ba4041073a20e0b7df2/nmap-service-probes#L7012
-- https://github.com/nmap/nmap/blob/7d19be12f357bbca02b43ba4041073a20e0b7df2/nmap-service-probes#L10371
-version: 20261124T175110Z
+version: 20261214T193713Z
