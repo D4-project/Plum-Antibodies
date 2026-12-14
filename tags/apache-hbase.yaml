@@ -8,8 +8,9 @@ tags:
 - proto:http
 - vendor:apache
 - product:hbase
+- cpe:/a:apache:hbase
 references:
 - https://hbase.apache.org
 - https://github.com/apache/hbase/blob/dcd112b85972660312476e0b46d093b61e19f566/hbase-server/src/main/resources/hbase-webapps/static/favicon.ico
 - https://github.com/apache/hbase/blob/dcd112b85972660312476e0b46d093b61e19f566/hbase-server/src/main/resources/hbase-webapps/master/header.jsp
-version: 20261117T141713Z
+version: 20261214T143319Z
