@@ -7,7 +7,8 @@ tags:
 - vendor:cisco
 - product:cisco-asa
 - type:firewall
+- cpe:/h:cisco:asa
 references:
 - https://github.com/nmap/nmap/blob/68739db8e4ec139c3865a33073c76c6fd13fb96c/nmap-service-probes#L8348
 - https://github.com/nmap/nmap/blob/68739db8e4ec139c3865a33073c76c6fd13fb96c/nmap-service-probes#L12183
-version: 20261113T094159Z
+version: 20261214T143319Z
