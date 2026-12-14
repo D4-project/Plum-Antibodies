@@ -8,4 +8,5 @@ tags:
 - lang:asp
 - vendor:microsoft
 - product:asp-net
-version: 20261119T093035Z
+- cpe:/a:microsoft:asp.net
+version: 20261214T143319Z
