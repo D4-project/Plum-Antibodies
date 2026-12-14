@@ -7,5 +7,5 @@ tags:
 - proto:http
 - product:freepbx-x
 - vendor:freepbx
-- cpe:/a:sangoma:freepbx
-version: 20261214T143319Z
+- cpe:a:sangoma:freepbx
+version: 20261214T203255Z
