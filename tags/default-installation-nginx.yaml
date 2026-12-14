@@ -8,6 +8,7 @@ tags:
 - product:nginx
 - vendor:nginx
 - vuln:default_page
+- cpe:/a:igor_sysoev:nginx
 references:
 - https://nginx.org/
-version: 20261124T175110Z
+version: 20261214T143319Z
