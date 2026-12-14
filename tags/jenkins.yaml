@@ -13,10 +13,11 @@ tags:
 - product:jenkins
 - vendor:jenkins
 - type:automation
+- cpe:a:jenkins:jenkins
 references:
 - https://www.jenkins.io/doc/book/platform-information/support-policy-java/
 - https://www.jenkins.io/
 - https://github.com/jenkinsci/jenkins/blob/1302bbe246f9a3484b1a5b46f6538f0f4913bbf6/core/src/main/java/hudson/Functions.java#L2703
 - https://github.com/jenkinsci/jenkins/blob/1302bbe246f9a3484b1a5b46f6538f0f4913bbf6/core/src/main/java/hudson/model/Api.java#L309
 - https://github.com/jenkinsci/jenkins/blob/1302bbe246f9a3484b1a5b46f6538f0f4913bbf6/war/src/main/webapp/favicon.ico
-version: 20261118T091449Z
+version: 20261214T210125Z
