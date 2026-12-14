@@ -7,6 +7,7 @@ tags:
 - vendor:cisco
 - product:cisco-unified-cm
 - type:voip
+- cpe:/a:cisco:unified_communications_manager
 references:
 - https://github.com/projectdiscovery/nuclei-templates/blob/284011e2bdb299c882d62a3fb6466f73a3b8d4e8/http/exposed-panels/cisco-cm-panel.yaml
-version: 20261113T094159Z
+version: 20261214T143319Z
