@@ -6,4 +6,5 @@ tags:
 - vendor:microsoft
 - proto:ssh
 - product:openssh
-version: 20261119T093035Z
+- cpe:/a:openbsd:openssh
+version: 20261214T143319Z
