@@ -10,7 +10,8 @@ tags:
 - product:directadmin
 - vendor:directadmin
 - type:hosting-panel
+- cpe:a:directadmin:directadmin
 references:
 - https://www.directadmin.com/
 - https://docs.directadmin.com/directadmin/skins-and-templates/customizing-login-page.html
-version: 20261023T092923Z
+version: 20261214T201619Z
