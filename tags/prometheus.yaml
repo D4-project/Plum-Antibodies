@@ -7,4 +7,5 @@ tags:
 - product:prometheus
 - type:supervision
 - vendor:prometheus
-version: 20261203T153057Z
+- cpe:/a:prometheus:prometheus
+version: 20261214T143319Z
