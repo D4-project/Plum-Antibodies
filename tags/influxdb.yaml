@@ -7,8 +7,7 @@ tags:
 - product:influxdb
 - vendor:influxdata
 - type:database
-- cpe:/a:influxdata:influxdb
+- cpe:a:influxdata:influxdb
 references:
 - https://www.influxdata.com/products/influxdb/
-- https://github.com/EdgeSecurityTeam/EHole/blob/9a91e0b3372537681d1b88a31cfab3d00620c1e5/finger.json
-version: 20261214T143319Z
+version: 20261214T205655Z
