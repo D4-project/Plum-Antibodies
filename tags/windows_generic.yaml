@@ -6,4 +6,5 @@ tags:
 - proto:http
 - vendor:microsoft
 - product:windows
-version: 20261119T093035Z
+- cpe:/o:microsoft:windows
+version: 20261214T143319Z
