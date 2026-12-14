@@ -7,9 +7,7 @@ tags:
 - vendor:oracle
 - product:oracle-database
 - type:database
+- cpe:a:oracle:database_server
 references:
 - https://www.oracle.com/database/
-- https://github.com/nmap/nmap/blob/7d19be12f357bbca02b43ba4041073a20e0b7df2/nmap-service-probes#L6867
-- https://github.com/nmap/nmap/blob/7d19be12f357bbca02b43ba4041073a20e0b7df2/nmap-service-probes#L7942
-- https://github.com/urbanadventurer/WhatWeb/blob/d279d93042d034f3fd29d5a893d44ccc0595d3f8/plugins/oracle-database.rb
-version: 20261117T155730Z
+version: 20261214T221256Z
