@@ -12,7 +12,8 @@ tags:
 - proto:http
 - vendor:cockpit-project
 - product:cockpit
+- cpe:/a:redhat:cockpit
 references:
 - https://docs.cockpit-project.org/cockpit-guide/latest/man/cockpit-ws.8.html
 - https://github.com/cockpit-project/cockpit/tree/3372232747f1225fd00f9bfb24e431fe55daaaa4/src/branding
-version: 20261202T132022Z
+version: 20261214T143319Z
