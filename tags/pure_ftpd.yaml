@@ -6,4 +6,5 @@ tags:
 - proto:ftp
 - product:pure-ftpd
 - vendor:pure
-version: 20261122T064719Z
+- cpe:/a:pureftpd:pure-ftpd
+version: 20261214T143319Z
