@@ -6,6 +6,7 @@ tags:
 - proto:http
 - product:windows-ce
 - vendor:microsoft
+- cpe:o:microsoft:windows_embedded_compact
 references:
 - https://learn.microsoft.com/en-us/lifecycle/products/windows-embedded-ce-60
-version: 20260918T053418Z
+version: 20261214T213446Z
