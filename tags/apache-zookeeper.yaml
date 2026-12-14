@@ -7,8 +7,7 @@ tags:
 - lang:java
 - vendor:apache
 - product:zookeeper
-- cpe:/a:apache:zookeeper
+- cpe:a:apache:zookeeper
 references:
 - https://zookeeper.apache.org/
-- https://github.com/nmap/nmap/blob/7d19be12f357bbca02b43ba4041073a20e0b7df2/nmap-service-probes#L15846
-version: 20261214T143319Z
+version: 20261214T192751Z
