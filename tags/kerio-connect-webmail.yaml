@@ -1,5 +1,5 @@
 name: kerio-connect-webmail
-description: Detect Kerio Connect (Webmail)
+description: Detect Kerio Connect HTTP interfaces from bundled favicons
 uuid: e8b0c770-145e-5857-94d0-ddcb99e632cd
 query: http_favicon_mmhash:-677167908 OR http_favicon_mmhash:-1678298769 OR http_favicon_mmhash:1320585097
   OR http_favicon_md5:1a3b74e9bf89145d7055f8b6b548b392
@@ -9,7 +9,7 @@ tags:
 - product:kerio-connect-webmail
 - type:webmail
 - vendor:kerio
-- cpe:/a:kerio:connect
+- cpe:a:gfi:kerio_connect
 references:
 - https://kerioconnect.it/
-version: 20261214T143319Z
+version: 20261214T211534Z
