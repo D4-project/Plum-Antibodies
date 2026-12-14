@@ -6,4 +6,5 @@ tags:
 - proto:http
 - product:sun-one-web-server
 - vendor:sun
-version: 20260918T053418Z
+- cpe:/a:sun:one_web_server
+version: 20261214T143319Z
