@@ -8,6 +8,7 @@ tags:
 - product:caddy
 - type:proxy
 - vendor:caddy
+- cpe:/a:matt_holt:caddy
 references:
 - https://caddyserver.com/docs/caddyfile/directives/reverse_proxy
-version: 20261124T175110Z
+version: 20261214T143319Z
