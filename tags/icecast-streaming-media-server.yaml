@@ -6,5 +6,5 @@ tags:
 - proto:http
 - product:icecast-streaming-media-server
 - vendor:icecast
-- cpe:/a:xiph:icecast
-version: 20261214T143319Z
+- cpe:a:xiph:icecast
+version: 20261214T205248Z
