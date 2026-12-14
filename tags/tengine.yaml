@@ -7,6 +7,7 @@ tags:
 - type:webserver
 - vendor:taobao
 - product:tengine
+- cpe:/a:alibaba:tengine
 references:
 - https://github.com/rapid7/recog/blob/f1191e24332c51d6a3d98457f64fba8dec340784/xml/http_servers.xml#L1068-L1075
-version: 20261124T175110Z
+version: 20261214T143319Z
