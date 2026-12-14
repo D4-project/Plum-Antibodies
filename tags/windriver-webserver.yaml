@@ -6,4 +6,5 @@ tags:
 - proto:http
 - product:windriver-webserver
 - vendor:windriver
-version: 20260918T053418Z
+- cpe:/a:windriver:web_server
+version: 20261214T143319Z
