@@ -6,4 +6,5 @@ tags:
 - proto:ftp
 - product:vsftpd
 - vendor:vsftpd
-version: 20261202T103102Z
+- cpe:/a:vsftpd:vsftpd
+version: 20261214T143319Z
