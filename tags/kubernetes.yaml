@@ -9,7 +9,7 @@ query: 'http_header:x-kubernetes-pf-flowschema-uid
 tags:
 - product:kubernetes
 - vendor:kubernetes
-- cpe:/a:kubernetes:kubernetes
+- cpe:a:kubernetes:kubernetes
 references:
 - https://kubernetes.io/docs/concepts/cluster-administration/flow-control/
-version: 20261214T143319Z
+version: 20261214T212110Z
