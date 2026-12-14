@@ -6,5 +6,5 @@ tags:
 - vendor:debian
 - proto:ftp
 - product:proftpd
-- cpe:/a:proftpd:proftpd
-version: 20261214T143319Z
+- cpe:a:proftpd:proftpd
+version: 20261214T201406Z
