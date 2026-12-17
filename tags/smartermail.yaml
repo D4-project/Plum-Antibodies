@@ -6,5 +6,5 @@ tags:
 - proto:http
 - product:smartermail
 - vendor:smartermail
-- cpe:/a:smartertools:smartermail
-version: 20261214T143319Z
+- cpe:a:smartertools:smartermail
+version: 20261217T003746Z
