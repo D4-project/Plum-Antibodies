@@ -6,5 +6,5 @@ tags:
 - proto:smtp
 - product:sendmail
 - vendor:sendmail
-- cpe:/a:sendmail:sendmail
-version: 20261214T143319Z
+- cpe:a:sendmail:sendmail
+version: 20261217T003115Z
