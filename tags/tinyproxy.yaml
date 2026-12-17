@@ -7,7 +7,7 @@ tags:
 - vendor:tinyproxy
 - product:tinyproxy
 - type:proxy
-- cpe:a:banu:tinyproxy
+- cpe:/a:banu:tinyproxy
 references:
 - https://tinyproxy.github.io/
-version: 20261217T004644Z
+version: 20261217T055644Z
