@@ -7,5 +7,5 @@ tags:
 - proto:ssh
 - product:sftp
 - vendor:solarwinds
-- cpe:a:solarwinds:serv-u
-version: 20261217T003528Z
+- cpe:/a:solarwinds:serv-u
+version: 20261217T055447Z
