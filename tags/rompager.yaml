@@ -7,7 +7,7 @@ tags:
 - type:webserver
 - vendor:allegro-software
 - product:rompager
-- cpe:a:allegrosoft:rompager
+- cpe:/a:allegrosoft:rompager
 references:
 - https://www.allegrosoft.com/
-version: 20261217T002732Z
+version: 20261217T055349Z
