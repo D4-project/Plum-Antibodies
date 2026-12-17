@@ -7,7 +7,7 @@ tags:
 - type:webserver
 - vendor:acme
 - product:thttpd
-- cpe:a:acme:thttpd
+- cpe:/a:acme:thttpd
 references:
 - https://www.acme.com/software/thttpd/
-version: 20261217T004554Z
+version: 20261217T055629Z
