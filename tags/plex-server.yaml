@@ -6,8 +6,7 @@ tags:
 - proto:http
 - product:plex-server
 - vendor:plex
-- cpe:/a:plex:plex_media_server
+- cpe:a:plex:media_server
 references:
 - https://developer.plex.tv/
-- https://github.com/urbanadventurer/WhatWeb/blob/d279d93042d034f3fd29d5a893d44ccc0595d3f8/plugins/plex-media-server.rb
-version: 20261214T143319Z
+version: 20261217T000638Z
