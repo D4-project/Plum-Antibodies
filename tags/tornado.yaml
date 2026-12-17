@@ -8,7 +8,7 @@ tags:
 - vendor:tornadoweb
 - product:tornado
 - lang:python
-- cpe:a:tornadoweb:tornado
+- cpe:/a:tornadoweb:tornado
 references:
 - https://www.tornadoweb.org/en/stable/
-version: 20261217T004735Z
+version: 20261217T055659Z
