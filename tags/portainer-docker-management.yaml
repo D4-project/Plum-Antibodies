@@ -6,5 +6,5 @@ tags:
 - proto:http
 - product:portainer-docker-management
 - vendor:portainer
-- cpe:a:portainer:portainer
-version: 20261217T000837Z
+- cpe:/a:portainer:portainer
+version: 20261217T055132Z
