@@ -6,7 +6,7 @@ tags:
 - proto:http
 - product:plex-server
 - vendor:plex
-- cpe:a:plex:media_server
+- cpe:/a:plex:media_server
 references:
 - https://developer.plex.tv/
-version: 20261217T000638Z
+version: 20261217T055118Z
