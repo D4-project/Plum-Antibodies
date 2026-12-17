@@ -8,8 +8,7 @@ tags:
 - product:redhat-jboss-eap
 - type:application-server
 - lang:java
-- cpe:/a:redhat:jboss_enterprise_application_platform
+- cpe:a:redhat:jboss_enterprise_application_platform
 references:
-- https://github.com/rapid7/recog/blob/f1191e24332c51d6a3d98457f64fba8dec340784/xml/html_title.xml
-- https://github.com/rapid7/recog/blob/f1191e24332c51d6a3d98457f64fba8dec340784/xml/http_servers.xml
-version: 20261214T143319Z
+- https://www.redhat.com/en/technologies/jboss-middleware/application-platform
+version: 20261217T002356Z
