@@ -6,7 +6,7 @@ tags:
 - proto:http
 - product:vmware-horizon
 - vendor:vmware
-- cpe:/a:vmware:horizon
+- cpe:a:vmware:horizon
 references:
 - https://www.vmware.com/
-version: 20261214T143319Z
+version: 20261217T005424Z
