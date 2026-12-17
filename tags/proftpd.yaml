@@ -6,5 +6,5 @@ tags:
 - proto:ftp
 - product:proftpd
 - vendor:proftpd
-- cpe:a:proftpd:proftpd
-version: 20261217T001107Z
+- cpe:/a:proftpd:proftpd
+version: 20261217T055201Z
