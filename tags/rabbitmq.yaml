@@ -6,5 +6,5 @@ tags:
 - proto:http
 - product:rabbitmq
 - vendor:rabbitmq
-- cpe:a:broadcom:rabbitmq_server
-version: 20261217T002121Z
+- cpe:/a:broadcom:rabbitmq_server
+version: 20261217T055304Z
