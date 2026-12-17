@@ -6,5 +6,5 @@ tags:
 - proto:http
 - product:rocket-chat
 - vendor:rocket
-- cpe:/a:rocketchat:rocket.chat
-version: 20261214T143319Z
+- cpe:a:rocket.chat:rocket.chat
+version: 20261217T002601Z
