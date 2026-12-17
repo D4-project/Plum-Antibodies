@@ -6,5 +6,5 @@ tags:
 - proto:http
 - product:twonky-server-media-streaming
 - vendor:twonky
-- cpe:a:lynxtechnology:twonky_server
-version: 20261217T005026Z
+- cpe:/a:lynxtechnology:twonky_server
+version: 20261217T055729Z
