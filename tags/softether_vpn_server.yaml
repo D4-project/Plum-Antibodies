@@ -7,5 +7,5 @@ tags:
 - type:vpn
 - product:softether_vpn
 - vendor:softether
-- cpe:/a:university_of_tsukuba:softether_vpn
-version: 20261214T143319Z
+- cpe:a:softether:vpn
+version: 20261217T003841Z
