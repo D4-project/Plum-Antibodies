@@ -7,7 +7,7 @@ tags:
 - type:webserver
 - product:nginx
 - vendor:nginx
-- cpe:a:f5:nginx
+- cpe:/a:f5:nginx
 references:
 - https://nginx.org/
-version: 20261214T215410Z
+version: 20261217T054732Z

@@ -6,7 +6,7 @@ tags:
 - proto:imap
 - product:kerio-connect
 - vendor:kerio
-- cpe:a:gfi:kerio_connect
+- cpe:/a:gfi:kerio_connect
 references:
 - https://kerioconnect.it/
-version: 20261214T211314Z
+version: 20261217T054732Z

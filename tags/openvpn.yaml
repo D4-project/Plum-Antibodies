@@ -9,7 +9,7 @@ tags:
 - product:openvpn
 - type:vpn
 - vendor:openvpn
-- cpe:a:openvpn:openvpn_access_server
+- cpe:/a:openvpn:openvpn_access_server
 references:
 - https://openvpn.net/
-version: 20261214T220751Z
+version: 20261217T054732Z

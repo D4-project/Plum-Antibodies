@@ -7,7 +7,7 @@ tags:
 - vendor:oracle
 - product:oracle-database
 - type:database
-- cpe:a:oracle:database_server
+- cpe:/a:oracle:database_server
 references:
 - https://www.oracle.com/database/
-version: 20261214T221148Z
+version: 20261217T054732Z

@@ -8,7 +8,7 @@ tags:
 - type:webserver
 - vendor:oracle
 - product:oracle-http-server
-- cpe:a:oracle:http_server
+- cpe:/a:oracle:http_server
 references:
 - https://docs.oracle.com/en/middleware/fusion-middleware/12.2.1.4/asadm/port-numbers.html
-version: 20261214T221613Z
+version: 20261217T054732Z

@@ -7,7 +7,7 @@ tags:
 - product:asyncssh
 - vendor:asyncssh
 - lang:python
-- cpe:a:asyncssh_project:asyncssh
+- cpe:/a:asyncssh_project:asyncssh
 references:
 - https://asyncssh.readthedocs.io/
-version: 20261214T194227Z
+version: 20261217T054732Z

@@ -6,7 +6,7 @@ tags:
 - proto:smtp
 - product:haraka
 - vendor:haraka
-- cpe:a:haraka_project:haraka
+- cpe:/a:haraka_project:haraka
 references:
 - https://haraka.github.io/
-version: 20261214T204301Z
+version: 20261217T054732Z

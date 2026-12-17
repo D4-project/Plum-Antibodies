@@ -7,10 +7,10 @@ tags:
 - proto:http
 - vendor:apache
 - product:spark
-- cpe:a:apache:spark
+- cpe:/a:apache:spark
 references:
 - https://spark.apache.org
 - https://github.com/apache/spark/blob/4657a4b328b95f5ff633273aeb1926ea13b2fe04/core/src/main/scala/org/apache/spark/deploy/master/ui/MasterPage.scala
 - https://github.com/apache/spark/blob/4657a4b328b95f5ff633273aeb1926ea13b2fe04/core/src/main/scala/org/apache/spark/deploy/worker/ui/WorkerPage.scala
 - https://github.com/apache/spark/blob/4657a4b328b95f5ff633273aeb1926ea13b2fe04/core/src/main/scala/org/apache/spark/ui/UIUtils.scala
-version: 20261214T192549Z
+version: 20261217T054732Z

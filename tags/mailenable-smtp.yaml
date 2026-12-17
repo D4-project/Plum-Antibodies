@@ -6,7 +6,7 @@ tags:
 - proto:smtp
 - product:mailenable
 - vendor:mailenable
-- cpe:a:mailenable:mailenable
+- cpe:/a:mailenable:mailenable
 references:
 - https://www.mailenable.com/
-version: 20261214T212944Z
+version: 20261217T054732Z

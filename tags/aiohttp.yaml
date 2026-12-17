@@ -8,7 +8,7 @@ tags:
 - vendor:aiohttp
 - product:aiohttp
 - lang:python
-- cpe:a:aiohttp:aiohttp
+- cpe:/a:aiohttp:aiohttp
 references:
 - https://docs.aiohttp.org/en/stable/web_reference.html
-version: 20261214T190934Z
+version: 20261217T054732Z

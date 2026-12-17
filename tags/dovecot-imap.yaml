@@ -6,5 +6,5 @@ tags:
 - product:dovecot
 - proto:imap
 - vendor:dovecot
-- cpe:a:dovecot:dovecot
-version: 20261214T201948Z
+- cpe:/a:dovecot:dovecot
+version: 20261217T054732Z

@@ -7,7 +7,7 @@ tags:
 - type:webserver
 - vendor:cesanta
 - product:mongoose
-- cpe:a:cesanta:mongoose
+- cpe:/a:cesanta:mongoose
 references:
 - https://mongoose.ws/
-version: 20261214T214144Z
+version: 20261217T054732Z

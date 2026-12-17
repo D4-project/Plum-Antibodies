@@ -8,7 +8,7 @@ tags:
 - vendor:h2database
 - type:database-management
 - lang:java
-- cpe:a:h2database:h2
+- cpe:/a:h2database:h2
 references:
 - https://h2database.com/html/main.html
-version: 20261214T204104Z
+version: 20261217T054732Z

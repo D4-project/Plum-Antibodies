@@ -6,5 +6,5 @@ tags:
 - proto:http
 - product:domoticz-home-automation
 - vendor:domoticz
-- cpe:a:domoticz:domoticz
-version: 20261214T201829Z
+- cpe:/a:domoticz:domoticz
+version: 20261217T054732Z

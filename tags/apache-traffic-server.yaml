@@ -7,7 +7,7 @@ tags:
 - vendor:apache
 - product:traffic-server
 - type:proxy
-- cpe:a:apache:traffic_server
+- cpe:/a:apache:traffic_server
 references:
 - https://trafficserver.apache.org
-version: 20261214T192704Z
+version: 20261217T054732Z

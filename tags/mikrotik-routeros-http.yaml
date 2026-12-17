@@ -8,7 +8,7 @@ tags:
 - proto:http
 - vendor:mikrotik
 - product:routeros
-- cpe:o:mikrotik:routeros
+- cpe:/o:mikrotik:routeros
 references:
 - https://mikrotik.com/software
-version: 20261214T213659Z
+version: 20261217T054732Z

@@ -7,7 +7,7 @@ tags:
 - proto:http
 - product:liferay-portal
 - vendor:liferay
-- cpe:a:liferay:liferay_portal
+- cpe:/a:liferay:liferay_portal
 references:
 - https://learn.liferay.com/faq/jakarta-ee-migration
-version: 20261214T212214Z
+version: 20261217T054732Z
