@@ -7,5 +7,5 @@ tags:
 - proto:ssh
 - product:sftp
 - vendor:ipswitch
-- cpe:/a:ipswitch:ws_ftp
-version: 20261214T143319Z
+- cpe:a:progress:ws_ftp_server
+version: 20261217T010141Z
