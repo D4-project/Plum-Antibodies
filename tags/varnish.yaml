@@ -7,7 +7,7 @@ tags:
 - product:varnish
 - type:proxy
 - vendor:varnish
-- cpe:/a:varnish-cache:varnish
+- cpe:a:varnish_cache_project:varnish_cache
 references:
 - https://www.varnish-software.com/
-version: 20261214T143319Z
+version: 20261217T005323Z
