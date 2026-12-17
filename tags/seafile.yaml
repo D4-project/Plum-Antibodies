@@ -6,5 +6,5 @@ tags:
 - proto:http
 - product:seafile
 - vendor:seafile
-- cpe:a:seafile:seafile
-version: 20261217T003008Z
+- cpe:/a:seafile:seafile
+version: 20261217T055419Z
