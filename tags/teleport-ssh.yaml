@@ -7,7 +7,7 @@ tags:
 - product:teleport
 - vendor:teleport
 - type:access-management
-- cpe:a:goteleport:teleport
+- cpe:/a:goteleport:teleport
 references:
 - https://goteleport.com/docs/enroll-resources/server-access/
-version: 20261217T004402Z
+version: 20261217T055558Z
