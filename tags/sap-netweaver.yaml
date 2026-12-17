@@ -6,7 +6,7 @@ tags:
 - proto:http
 - product:sap-netweaver
 - vendor:sap
-- cpe:a:sap:netweaver
+- cpe:/a:sap:netweaver
 references:
 - https://www.sap.com/
-version: 20261217T002847Z
+version: 20261217T055404Z
