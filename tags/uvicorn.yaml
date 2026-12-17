@@ -7,7 +7,7 @@ tags:
 - type:webserver
 - product:uvicorn
 - vendor:uvicorn
-- cpe:/a:encode:uvicorn
+- cpe:a:encode:uvicorn
 references:
 - https://uvicorn.dev/server-behavior/
-version: 20261214T143319Z
+version: 20261217T005200Z
