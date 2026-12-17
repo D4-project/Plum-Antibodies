@@ -8,7 +8,7 @@ tags:
 - vendor:twistedmatrix
 - product:twisted-web
 - lang:python
-- cpe:a:twistedmatrix:twistedweb
+- cpe:/a:twistedmatrix:twistedweb
 references:
 - https://docs.twisted.org/en/stable/web/
-version: 20261217T004925Z
+version: 20261217T055714Z
