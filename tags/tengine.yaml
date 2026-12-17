@@ -7,7 +7,7 @@ tags:
 - type:webserver
 - vendor:taobao
 - product:tengine
-- cpe:a:alibaba:tengine
+- cpe:/a:alibaba:tengine
 references:
 - https://tengine.taobao.org/
-version: 20261217T004459Z
+version: 20261217T055615Z
