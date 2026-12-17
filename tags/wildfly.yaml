@@ -9,7 +9,7 @@ tags:
 - product:wildfly
 - vendor:wildfly
 - type:application-server
-- cpe:a:redhat:wildfly
+- cpe:/a:redhat:wildfly
 references:
 - https://docs.redhat.com/en/documentation/red_hat_jboss_enterprise_application_platform/7.2/pdf/introduction_to_jboss_eap/Red_Hat_JBoss_Enterprise_Application_Platform-7.2-Introduction_to_JBoss_EAP-en-US.pdf
-version: 20261217T005727Z
+version: 20261217T060509Z
