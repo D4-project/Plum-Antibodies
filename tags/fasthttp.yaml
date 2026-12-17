@@ -7,7 +7,7 @@ tags:
 - type:webserver
 - product:fasthttp
 - lang:go
-- cpe:a:fasthttp_project:fasthttp
+- cpe:/a:fasthttp_project:fasthttp
 references:
 - https://github.com/valyala/fasthttp
-version: 20261214T202437Z
+version: 20261217T054732Z

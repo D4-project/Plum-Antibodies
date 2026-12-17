@@ -7,7 +7,7 @@ tags:
 - product:minio
 - vendor:minio
 - type:storage
-- cpe:a:minio:minio
+- cpe:/a:minio:minio
 references:
 - https://min.io/
-version: 20261214T213757Z
+version: 20261217T054732Z

@@ -11,7 +11,7 @@ tags:
 - lang:java
 - product:tomcat
 - vendor:apache
-- cpe:a:apache:tomcat
+- cpe:/a:apache:tomcat
 references:
 - https://tomcat.apache.org/
-version: 20261214T193713Z
+version: 20261217T054732Z

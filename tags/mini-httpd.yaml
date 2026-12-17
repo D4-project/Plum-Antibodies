@@ -7,7 +7,7 @@ tags:
 - type:webserver
 - vendor:acme
 - product:mini-httpd
-- cpe:a:acme:mini_httpd
+- cpe:/a:acme:mini_httpd
 references:
 - https://www.acme.com/software/mini_httpd/
-version: 20261214T213903Z
+version: 20261217T054732Z

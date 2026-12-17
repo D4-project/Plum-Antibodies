@@ -7,7 +7,7 @@ tags:
 - product:influxdb
 - vendor:influxdata
 - type:database
-- cpe:a:influxdata:influxdb
+- cpe:/a:influxdata:influxdb
 references:
 - https://www.influxdata.com/products/influxdb/
-version: 20261214T205655Z
+version: 20261217T054732Z

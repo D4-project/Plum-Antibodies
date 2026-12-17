@@ -9,7 +9,7 @@ tags:
 - product:kerio-connect-webmail
 - type:webmail
 - vendor:kerio
-- cpe:a:gfi:kerio_connect
+- cpe:/a:gfi:kerio_connect
 references:
 - https://kerioconnect.it/
-version: 20261214T211534Z
+version: 20261217T054732Z

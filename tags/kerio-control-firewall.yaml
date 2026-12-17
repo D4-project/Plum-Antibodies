@@ -6,5 +6,5 @@ tags:
 - proto:http
 - product:kerio-control-firewall
 - vendor:kerio
-- cpe:a:gfi:kerio_control
-version: 20261214T211704Z
+- cpe:/a:gfi:kerio_control
+version: 20261217T054732Z

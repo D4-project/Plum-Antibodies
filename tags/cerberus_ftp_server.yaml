@@ -7,5 +7,5 @@ tags:
 - proto:ssh
 - product:sftp
 - vendor:cerberus
-- cpe:a:cerberusftp:ftp_server
-version: 20261214T195044Z
+- cpe:/a:cerberusftp:ftp_server
+version: 20261217T054732Z

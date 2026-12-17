@@ -7,7 +7,7 @@ tags:
 - proto:smtp
 - vendor:apache
 - product:james
-- cpe:a:apache:james
+- cpe:/a:apache:james
 references:
 - https://james.apache.org
-version: 20261214T192252Z
+version: 20261217T054732Z

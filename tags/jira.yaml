@@ -11,8 +11,8 @@ tags:
 - product:jira
 - vendor:atlassian
 - type:issue-tracker
-- cpe:a:atlassian:jira
+- cpe:/a:atlassian:jira
 references:
 - https://www.atlassian.com/software/jira
 - https://confluence.atlassian.com/security/supported-platforms-in-jira-1409092896.html
-version: 20261214T211145Z
+version: 20261217T054732Z

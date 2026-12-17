@@ -7,7 +7,7 @@ tags:
 - product:openvpn
 - vendor:openvpn
 - type:vpn
-- cpe:a:openvpn:openvpn
+- cpe:/a:openvpn:openvpn
 references:
 - https://openvpn.net/community-docs/controlling-a-running-openvpn-process/
-version: 20261214T220856Z
+version: 20261217T054732Z

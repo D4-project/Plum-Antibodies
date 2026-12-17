@@ -6,5 +6,5 @@ tags:
 - proto:http
 - product:gogs
 - vendor:gogs
-- cpe:a:gogs:gogs
-version: 20261214T203733Z
+- cpe:/a:gogs:gogs
+version: 20261217T054732Z

@@ -7,5 +7,5 @@ tags:
 - type:webserver
 - product:lighttpd
 - vendor:lighttpd
-- cpe:a:lighttpd:lighttpd
-version: 20261214T212315Z
+- cpe:/a:lighttpd:lighttpd
+version: 20261217T054732Z

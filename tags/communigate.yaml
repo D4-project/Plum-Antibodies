@@ -6,5 +6,5 @@ tags:
 - proto:http
 - product:communigate
 - vendor:communigate
-- cpe:a:communigate:communigate_pro
-version: 20261214T200454Z
+- cpe:/a:communigate:communigate_pro
+version: 20261217T054732Z

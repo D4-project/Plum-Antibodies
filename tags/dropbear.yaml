@@ -6,5 +6,5 @@ tags:
 - product:dropbear
 - proto:ssh
 - vendor:dropbear
-- cpe:a:dropbear_ssh_project:dropbear_ssh
-version: 20261214T202046Z
+- cpe:/a:dropbear_ssh_project:dropbear_ssh
+version: 20261217T054732Z

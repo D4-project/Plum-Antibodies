@@ -7,7 +7,7 @@ tags:
 - lang:java
 - vendor:apache
 - product:zookeeper
-- cpe:a:apache:zookeeper
+- cpe:/a:apache:zookeeper
 references:
 - https://zookeeper.apache.org/
-version: 20261214T192751Z
+version: 20261217T054732Z
