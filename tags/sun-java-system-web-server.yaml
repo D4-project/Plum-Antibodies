@@ -1,0 +1,14 @@
+name: sun-java-system-web
+description: Detect Sun Java System Web Server using its shared favicon and Server signature
+uuid: 9554da0e-e2ca-4f38-a590-71ff02bf3d71
+query: >-
+  http_favicon_md5:A28EBCAC852795FE30D8E99A23D377C1
+  AND http_server.bg:"Sun-Java-System-Web-Server/"
+tags:
+- proto:http
+- product:sun-java-system-web-server
+- vendor:sun
+- cpe:/a:sun:java_system_web_server
+references:
+- https://nvd.nist.gov/products/cpe/detail/0B2FCA86-2CB0-46DF-8B25-AD1FE527165E
+version: 20261219T101028Z

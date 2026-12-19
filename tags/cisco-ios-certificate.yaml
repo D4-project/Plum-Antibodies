@@ -1,13 +1,12 @@
 name: cisco-ios-certificate
-description: Detect Cisco IOS self-signed certificate
+description: Detect shared Cisco IOS and IOS XE self-signed certificate branding
 uuid: d2b184ca-354e-4563-a5e7-cd69d06d7e9e
-# IOS and IOS XE share this CN prefix, which may have a device-specific suffix.
+# IOS and IOS XE share this prefix; it does not select either OS CPE or a model.
 query: x509_subject_cn.bg:IOS-Self-Signed-Certificate
 tags:
 - proto:tls
 - vendor:cisco
 - product:ios
 references:
-- https://www.shodan.io/search?query=ssl.cert.subject.cn%3A%22IOS-Self-Signed-Certificate%22
-- https://www.cisco.com/
-version: 20261113T091946Z
+- https://www.cisco.com/c/en/us/td/docs/ios/ios_xe/sec_secure_connectivity/configuration/guide/convert/sec_pki_xe_3s_book/sec_cert_enroll_pki_xe.html
+version: 20261219T103542Z
