@@ -10,6 +10,7 @@ tags:
 - type:webserver
 - product:httpd
 - vendor:apache
+- cpe:/a:apache:http_server
 references:
 - https://httpd.apache.org/
-version: 20261127T000000Z
+version: 20261217T054732Z
