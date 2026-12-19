@@ -19,3 +19,9 @@ retired_rules:
 - name: synology-dsm-4-2
   uuid: 100c0738-ae10-5f0e-8930-2a71add5e968
   replaced_by: 8ef6a0d3-b2fb-5ac6-ba1d-59f8a274a701
+- name: ntop-3-3-6-5-0-1
+  uuid: e8302fee-4043-5908-8716-2ccae91b2800
+  replaced_by: b3d81b06-07b6-5302-bdf8-45bbdfbcc928
+- name: jetty-5-1-14
+  uuid: 54a904cb-c92c-5b4a-9a88-3dc529bbd996
+  replaced_by: df20d9c8-51b6-5ebe-8af2-8fc53713bf5c
