@@ -11,9 +11,10 @@ tags:
 - product:zabbix
 - vendor:zabbix
 - type:monitoring
+- cpe:/a:zabbix:zabbix
 references:
 - https://www.zabbix.com/
 - https://www.zabbix.com/documentation/current/en/manual/web_interface/cookies
 - https://github.com/zabbix/zabbix/blob/master/ui/include/defines.inc.php
 - https://github.com/zabbix/zabbix/blob/master/ui/favicon.ico
-version: 20261024T103136Z
+version: 20261217T060555Z

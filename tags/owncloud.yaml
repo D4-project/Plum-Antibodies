@@ -11,8 +11,9 @@ tags:
 - proto:http
 - product:owncloud
 - vendor:owncloud
+- cpe:/a:owncloud:owncloud_server
 references:
 - https://owncloud.com/
 - https://github.com/owncloud/core/blob/master/core/img/favicon.ico
 - https://github.com/owncloud/core/blob/master/lib/private/legacy/defaults.php
-version: 20261024T092752Z
+version: 20261217T054732Z
