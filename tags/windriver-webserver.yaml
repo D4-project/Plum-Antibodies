@@ -1,10 +1,12 @@
 name: windriver-webserver
-description: Detect WindRiver-WebServer
+description: Detect the Wind River WebServer component from its favicon
 uuid: fcb1b4fa-6d67-5cbb-a7fd-377382854d0b
+# This component marker does not establish a VxWorks OS or hardware CPE.
 query: http_favicon_mmhash:74935566
 tags:
 - proto:http
 - product:windriver-webserver
 - vendor:windriver
-- cpe:/a:windriver:web_server
-version: 20261214T143319Z
+references:
+- https://www.windriver.com/
+version: 20261219T105733Z
