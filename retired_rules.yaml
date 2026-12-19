@@ -1,6 +1,12 @@
 # Retired rule identities; this file is not an active detection rule.
 # Automatic source-aware retirement is tracked in Plum-Island #282.
 retired_rules:
+- name: apache-linux
+  uuid: bf794508-afa5-5cc2-bf7b-85a00f921bcd
+  replaced_by: 977cf105-2447-59c5-8b2e-3af15005c504
+- name: apache-macos
+  uuid: c799db53-ac5d-5a5d-9a7f-cf1f8a4e9756
+  replaced_by: 977cf105-2447-59c5-8b2e-3af15005c504
 - name: atlassian-jira
   uuid: bb226460-8e5c-52ad-a2e0-ddd9de8425f4
   replaced_by: bb9e4d87-89a3-5e73-856d-8202171d9b4b
@@ -19,3 +25,9 @@ retired_rules:
 - name: synology-dsm-4-2
   uuid: 100c0738-ae10-5f0e-8930-2a71add5e968
   replaced_by: 8ef6a0d3-b2fb-5ac6-ba1d-59f8a274a701
+- name: ntop-3-3-6-5-0-1
+  uuid: e8302fee-4043-5908-8716-2ccae91b2800
+  replaced_by: b3d81b06-07b6-5302-bdf8-45bbdfbcc928
+- name: jetty-5-1-14
+  uuid: 54a904cb-c92c-5b4a-9a88-3dc529bbd996
+  replaced_by: df20d9c8-51b6-5ebe-8af2-8fc53713bf5c
