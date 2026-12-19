@@ -1,10 +1,14 @@
-name: sun-one-web-server-a28ebc
-description: Detect Sun ONE web server
+name: sun-one-web-server
+description: Detect Sun ONE Web Server using its shared favicon and Server signature
 uuid: 9affa62c-9284-5358-8f2c-e30b7bec11f3
-query: http_favicon_md5:A28EBCAC852795FE30D8E99A23D377C1
+query: >-
+  http_favicon_md5:A28EBCAC852795FE30D8E99A23D377C1
+  AND http_server.bg:"Sun-ONE-Web-Server/"
 tags:
 - proto:http
 - product:sun-one-web-server
 - vendor:sun
 - cpe:/a:sun:one_web_server
-version: 20261214T143319Z
+references:
+- https://nvd.nist.gov/products/cpe/detail/3CFACF18-B3BB-4D34-9A04-C5B9B8C7755E
+version: 20261219T101028Z
