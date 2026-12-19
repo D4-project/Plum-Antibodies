@@ -7,8 +7,9 @@ tags:
 - vendor:oracle
 - product:oracle-enterprise-manager
 - type:monitoring
+- cpe:/a:oracle:enterprise_manager
 references:
 - https://www.oracle.com/enterprise-manager/
 - https://github.com/nmap/nmap/blob/7d19be12f357bbca02b43ba4041073a20e0b7df2/nmap-service-probes#L11503
 - https://github.com/praetorian-inc/nerva/blob/a8e483323df3d3f885ef5c64264a6dbeba5b8d93/pkg/plugins/services/oracleem/oracleem.go
-version: 20261117T155817Z
+version: 20261214T143319Z
