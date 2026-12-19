@@ -7,7 +7,7 @@ tags:
 - type:webserver
 - vendor:acme
 - product:mini-httpd
+- cpe:/a:acme:mini_httpd
 references:
-- https://github.com/rapid7/recog/blob/f1191e24332c51d6a3d98457f64fba8dec340784/xml/http_servers.xml#L930
-- https://github.com/rapid7/recog/blob/f1191e24332c51d6a3d98457f64fba8dec340784/xml/http_servers.xml#L2856
-version: 20261124T175110Z
+- https://www.acme.com/software/mini_httpd/
+version: 20261217T054732Z
