@@ -34,3 +34,6 @@ retired_rules:
 - name: centos
   uuid: e10dd002-9913-4358-b05b-7459e8f99a29
   replaced_by: f9ee58b9-bf00-44f0-b8d6-e00be57d3e65
+- name: windows-generic
+  uuid: ec9dc89a-450e-505b-9dbc-1cc210138468
+  replaced_by: dc0751ed-c102-5f3e-a135-d59847b9be56

@@ -1,7 +1,7 @@
 name: microsoft-iis
-description: Detect Microsoft IIS
+description: Detect Microsoft IIS from its explicit HTTP Server signature
 uuid: dc0751ed-c102-5f3e-a135-d59847b9be56
-query: http_favicon_mmhash:-1414475558 OR http_server.bg:microsoft-iis
+query: http_server.bg:microsoft-iis
 tags:
 - proto:http
 - type:webserver
@@ -10,4 +10,4 @@ tags:
 - cpe:/a:microsoft:internet_information_services
 references:
 - https://www.microsoft.com/
-version: 20261214T143319Z
+version: 20261219T101314Z
