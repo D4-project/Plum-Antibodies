@@ -6,4 +6,5 @@ tags:
 - proto:http
 - product:netdata-dashboard
 - vendor:netdata
-version: 20260918T053418Z
+- cpe:/a:netdata:netdata
+version: 20261217T054732Z
