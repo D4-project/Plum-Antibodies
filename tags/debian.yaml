@@ -11,6 +11,7 @@ tags:
 - vendor:debian
 - product:debian
 - type:linux
+- cpe:/o:debian:debian_linux
 references:
 - https://www.debian.org/
-version: 20261207T132803Z
+version: 20261214T143319Z
