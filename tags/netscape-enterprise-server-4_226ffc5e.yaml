@@ -1,10 +1,14 @@
-name: netscape-enterprise-serve
-description: Detect Netscape Enterprise Server 4
+name: netscape-enterprise
+description: Detect Netscape Enterprise Server using its favicon and HTTP server signature
 uuid: 296eadb4-2ba4-5460-bf7a-18677e38c45e
-query: http_favicon_md5:226FFC5E483B85EC261654FE255E60BE
+query: >-
+  http_favicon_md5:226FFC5E483B85EC261654FE255E60BE
+  AND http_server.bg:"Netscape-Enterprise/"
 tags:
 - proto:http
-- product:netscape-enterprise-server-4
+- product:netscape-enterprise-server
 - vendor:netscape
 - cpe:/a:netscape:enterprise_server
-version: 20261214T143319Z
+references:
+- https://nvd.nist.gov/products/cpe/detail/F01237CD-0E76-411B-9060-A0CB8664CD51
+version: 20261219T100515Z
