@@ -1,6 +1,7 @@
 name: simplehttp
-description: Detect SimpleHTTP
+description: Detect the Python SimpleHTTP handler from its HTTP Server signature
 uuid: 7f4ad5e7-7b06-5e49-99f9-209027324fb3
+# Handler branding does not establish a specific Python interpreter CPE.
 query: http_server.bg:"SimpleHTTP"
 tags:
 - proto:http
@@ -8,5 +9,6 @@ tags:
 - product:simplehttp
 - lang:python
 - vendor:python
-- cpe:/a:python:simplehttpserver
-version: 20261214T143319Z
+references:
+- https://docs.python.org/3/library/http.server.html
+version: 20261219T105250Z
