@@ -1,13 +1,11 @@
 name: cisco-ssh
-description: Detect Cisco SSH (router)
+description: Detect the Cisco SSH implementation from its identification banner
 uuid: a9347f95-8124-55b2-95a5-e0fa5ba526c8
 query: banner.bg:ssh-2.0-cisco-
 tags:
 - vendor:cisco
-- type:router
 - proto:ssh
 - product:cisco-ssh
-- cpe:/a:cisco:ssh
 references:
 - https://www.cisco.com/
-version: 20261214T143319Z
+version: 20261219T113108Z
