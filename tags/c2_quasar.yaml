@@ -1,11 +1,13 @@
 name: c2-quasar
-description: Detect Quasar RAT C2 certificate
+description: Detect the default Quasar RAT C2 certificate issuer marker
 uuid: 3685fc64-3711-503f-92bb-1817ae462098
+# A certificate marker does not establish operator intent, authenticity or version.
 query: x509_issuer_cn:"Quasar Server CA"
 tags:
 - proto:tls
 - product:quasar-rat
 - vendor:quasar
 - type:c2
-- cpe:/a:quasar:quasarrat
-version: 20261214T143319Z
+references:
+- https://github.com/quasar/Quasar
+version: 20261219T113418Z
