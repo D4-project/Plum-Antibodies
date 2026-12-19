@@ -1,9 +1,13 @@
 name: macos-server-apple
-description: Detect macOS Server (Apple)
+description: Detect the Apple macOS Server web portal from its title and shared Apple icon
 uuid: 04e8421e-eb1a-5375-85fd-b4d508493a31
-query: http_favicon_mmhash:1629518721
+query: >-
+  http_favicon_mmhash:1629518721
+  AND http_title:"macOS Server"
 tags:
 - proto:http
 - product:macos-server-apple
-- vendor:macos
-version: 20260918T053418Z
+- vendor:apple
+references:
+- https://support.apple.com/en-gb/101601
+version: 20261219T103251Z

@@ -1,16 +1,16 @@
-name: mysql
-description: Detect MySQL
+name: mysql-protocol
+description: Detect MySQL-compatible database protocol greetings and connection refusals
 uuid: e5347d76-dc17-5e57-a0c6-0ae5e4c8bd41
-query: banner.bg:"J\x00\x00\x00\x0A" AND banner.lk:"this MySQL server" OR banner.bg:"G\x00\x00\x00\xFF" AND banner.lk:"this
-  MySQL server" OR banner.bg:"I\x00\x00\x00\x0A" OR banner.lk:"\x00mysql_native_password" OR banner.lk:"is not allowed
-  to connect to this MySQL server" OR banner.lk:caching_sha2_password
+query: >-
+  banner.lk:mysql_native_password
+  OR banner.lk:caching_sha2_password
+  OR banner.lk:"this MySQL server"
+  OR banner.lk:"this MariaDB server"
 tags:
 - proto:sql
-- product:mysql
-- vendor:mysql
+- proto:mysql
 - type:database
 references:
-- https://www.mysql.com/
-- https://github.com/mysql/mysql-server/blob/9fc8d60003b4eee32767c1e30942f222c3508c31/sql/auth/sql_authentication.cc#L1007
-- https://github.com/mysql/mysql-server/blob/9fc8d60003b4eee32767c1e30942f222c3508c31/sql/auth/sql_authentication.cc#L1728
-version: 20261117T155955Z
+- https://dev.mysql.com/doc/dev/mysql-server/latest/page_protocol_connection_phase_packets_protocol_handshake_v10.html
+- https://mariadb.com/docs/server/reference/clientserver-protocol/connection
+version: 20261219T101947Z

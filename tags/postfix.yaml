@@ -5,6 +5,7 @@ query: banner.bg:220 AND banner.lk:"esmtp postfix"
 tags:
 - proto:smtp
 - product:postfix
+- cpe:/a:postfix:postfix
 references:
 - https://www.postfix.org/
-version: 20260918T053418Z
+version: 20261217T055146Z
