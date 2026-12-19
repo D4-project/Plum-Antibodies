@@ -7,6 +7,7 @@ tags:
 - type:webserver
 - product:caddy
 - vendor:caddy
+- cpe:/a:caddyserver:caddy
 references:
 - https://caddyserver.com/docs/
-version: 20261124T175110Z
+version: 20261217T054732Z
