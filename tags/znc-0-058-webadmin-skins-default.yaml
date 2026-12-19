@@ -1,10 +1,10 @@
-name: znc-0-058-webadmin-skins
-description: Detect znc (0.058, webadmin/skins/default)
+name: znc-branding
+description: Detect ZNC project favicon branding
 uuid: 7b1a605c-3177-59ad-aa18-03ea7c1c3962
 query: http_favicon_md5:6434232D43F27EF5462BA5BA345E03DF
 tags:
 - proto:http
-- product:znc-0-058-webadmin-skins-default
 - vendor:znc
-- cpe:/a:znc:znc
-version: 20261214T143319Z
+references:
+- https://wiki.znc.in/
+version: 20261219T104428Z
