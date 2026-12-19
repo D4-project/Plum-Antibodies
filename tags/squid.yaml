@@ -1,11 +1,13 @@
 name: squid
-description: Detect Squid
+description: Detect the Squid proxy from its HTTP Server branding
 uuid: 2c0e5e83-c1ff-54fd-96df-d4bbfdf957b4
-query: http_Server.lk:squid or http_favicon_md5:A967C8BFDE9EA0869637294B679B7251
+query: http_server.lk:squid
 tags:
 - proto:http
 - product:squid
-- product:proxy
+- type:proxy
 - vendor:squid
 - cpe:/a:squid-cache:squid
-version: 20261214T143319Z
+references:
+- https://www.squid-cache.org/
+version: 20261219T104236Z
