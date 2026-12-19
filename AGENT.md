@@ -137,3 +137,9 @@ Before committing changes to a rule, run the sanity checker and inspect both
 its per-rule output and its exit status. Do not treat a warning as harmless:
 the checker is intended to catch malformed YAML, unsupported search syntax,
 missing versions, and tags that cannot be imported safely.
+
+## Detection-rule evidence and CPE identity contract
+
+Follow [Writing Antibodies Detection Rules](skill_writing_antibodies.md) for all rule changes. Check duplicates, preserve real evidence and keep an issue open when proof is missing. Every YAML modification requires a fresh UTC version.
+
+Canonical CPE identity tags use `cpe:/<part>:<vendor>:<product>`, with part `a`, `h`, or `o`, lowercase and no version/edition fields. For example, store `cpe:/a:zabbix:zabbix`. Search accepts both `tag:cpe:/a:zabbix:zabbix` and the compact alias `tag:cpe:a:zabbix:zabbix`. This convention supersedes the earlier slashless format.
