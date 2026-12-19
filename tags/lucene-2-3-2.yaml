@@ -6,4 +6,5 @@ tags:
 - proto:http
 - product:lucene-2-3-2
 - vendor:lucene
-version: 20260918T053418Z
+- cpe:/a:apache:lucene
+version: 20261214T143319Z
