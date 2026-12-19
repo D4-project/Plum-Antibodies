@@ -1,10 +1,12 @@
 name: infinet-wireless-wanflex
-description: Detect InfiNet Wireless / WANFleX (Network)
+description: Detect the InfiNet WANFleX web interface from its favicon
 uuid: 0b3e0ead-16d5-5b46-b08b-de79c37e619a
+# This interface fingerprint does not establish a hardware model or OS/application CPE.
 query: http_favicon_mmhash:1648531157
 tags:
 - proto:http
 - product:infinet-wireless-wanflex-network
 - vendor:infinet
-- cpe:/a:infinet:wanflex
-version: 20261214T143319Z
+references:
+- https://infinetwireless.com/
+version: 20261219T104936Z
