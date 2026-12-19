@@ -6,4 +6,5 @@ tags:
 - proto:ftp
 - vendor:microsoft
 - product:microsoft-ftp-service
-version: 20261119T093035Z
+- cpe:/a:microsoft:ftp_service
+version: 20261217T054732Z
