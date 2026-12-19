@@ -8,7 +8,8 @@ tags:
 - proto:http
 - vendor:apache
 - product:hadoop-hdfs
+- cpe:/a:apache:hadoop
 references:
 - https://hadoop.apache.org/
 - https://github.com/apache/hadoop/blob/aff670a9b19041254e192da52aaca5a2adb24084/hadoop-hdfs-project/hadoop-hdfs/src/main/webapps/hdfs/dfshealth.html
-version: 20261117T141532Z
+version: 20261217T054732Z
