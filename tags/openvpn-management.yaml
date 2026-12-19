@@ -7,7 +7,7 @@ tags:
 - product:openvpn
 - vendor:openvpn
 - type:vpn
+- cpe:/a:openvpn:openvpn
 references:
 - https://openvpn.net/community-docs/controlling-a-running-openvpn-process/
-- https://github.com/praetorian-inc/fingerprintx/blob/48019490954a735898405a4aa304067a18d8ee7b/pkg/plugins/services/openvpn/openvpn.go
-version: 20261203T144144Z
+version: 20261217T054732Z
