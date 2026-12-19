@@ -1,13 +1,13 @@
 name: openbsd-httpd
 description: Detect OpenBSD httpd from its HTTP Server header
 uuid: dbc6578e-a737-434c-853f-a9c872f8220f
+# The application header does not establish a host OpenBSD OS CPE.
 query: http_server:"OpenBSD httpd"
 tags:
 - proto:http
 - type:webserver
 - vendor:openbsd
 - product:openbsd-httpd
-- cpe:/a:openbsd:httpd
 references:
-- https://github.com/nmap/nmap/blob/7d19be12f357bbca02b43ba4041073a20e0b7df2/nmap-service-probes#L10849
-version: 20261214T143319Z
+- https://man.openbsd.org/httpd.8
+version: 20261219T105855Z
