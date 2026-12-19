@@ -31,3 +31,6 @@ retired_rules:
 - name: jetty-5-1-14
   uuid: 54a904cb-c92c-5b4a-9a88-3dc529bbd996
   replaced_by: df20d9c8-51b6-5ebe-8af2-8fc53713bf5c
+- name: centos
+  uuid: e10dd002-9913-4358-b05b-7459e8f99a29
+  replaced_by: f9ee58b9-bf00-44f0-b8d6-e00be57d3e65
