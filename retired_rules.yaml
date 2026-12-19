@@ -1,6 +1,12 @@
 # Retired rule identities; this file is not an active detection rule.
 # Automatic source-aware retirement is tracked in Plum-Island #282.
 retired_rules:
+- name: apache-linux
+  uuid: bf794508-afa5-5cc2-bf7b-85a00f921bcd
+  replaced_by: 977cf105-2447-59c5-8b2e-3af15005c504
+- name: apache-macos
+  uuid: c799db53-ac5d-5a5d-9a7f-cf1f8a4e9756
+  replaced_by: 977cf105-2447-59c5-8b2e-3af15005c504
 - name: atlassian-jira
   uuid: bb226460-8e5c-52ad-a2e0-ddd9de8425f4
   replaced_by: bb9e4d87-89a3-5e73-856d-8202171d9b4b
