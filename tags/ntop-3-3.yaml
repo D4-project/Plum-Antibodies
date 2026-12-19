@@ -1,9 +1,15 @@
-name: ntop-3-3
-description: Detect ntop (3.3)
+name: ntop
+description: Detect classic ntop using its favicon and HTTP server signature
 uuid: b3d81b06-07b6-5302-bdf8-45bbdfbcc928
-query: http_favicon_md5:0B2481EBC335A2D70FCF0CBA0B3CE0FC
+query: >-
+  http_favicon_md5:0B2481EBC335A2D70FCF0CBA0B3CE0FC AND http_server.bg:"ntop/"
+  OR http_favicon_md5:11ABB4301D06DCCC36D1B5F6DCAD093E AND http_server.bg:"ntop/"
 tags:
 - proto:http
-- product:ntop-3-3
+- product:ntop
 - vendor:ntop
-version: 20260918T053418Z
+- type:monitoring
+- cpe:/a:ntop:ntop
+references:
+- https://www.ntop.org/
+version: 20261219T093501Z
