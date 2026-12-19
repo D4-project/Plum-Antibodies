@@ -1,13 +1,15 @@
-name: jetty-404
+name: jetty-favicon
 description: Detect Jetty from its bundled favicon
 uuid: df20d9c8-51b6-5ebe-8af2-8fc53713bf5c
-query: http_favicon_mmhash:-629047854
+query: >-
+  http_favicon_mmhash:-629047854
+  OR http_favicon_md5:ED7D5C39C69262F4BA95418D4F909B10
 tags:
 - lang:java
 - proto:http
-- product:jetty-404
+- product:jetty
 - vendor:jetty
 - cpe:/a:eclipse:jetty
 references:
 - https://jetty.org/
-version: 20261217T054732Z
+version: 20261219T093757Z
