@@ -7,6 +7,7 @@ tags:
 - proto:http
 - product:rapid7-nexpose
 - vendor:rapid7
+- cpe:/a:rapid7:nexpose
 references:
 - https://docs.rapid7.com/insight/release-notes-2026-june/
-version: 20261117T132913Z
+version: 20261214T143319Z
