@@ -8,6 +8,7 @@ tags:
 - vendor:tornadoweb
 - product:tornado
 - lang:python
+- cpe:/a:tornadoweb:tornado
 references:
-- https://github.com/rapid7/recog/blob/f1191e24332c51d6a3d98457f64fba8dec340784/xml/http_servers.xml#L2589
-version: 20261124T175110Z
+- https://www.tornadoweb.org/en/stable/
+version: 20261217T055659Z
