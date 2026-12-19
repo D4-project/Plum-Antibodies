@@ -1,13 +1,13 @@
 name: global-protect
-description: Detect GlobalProtect (VPN)
+description: Detect a GlobalProtect VPN portal from collected HTTP title and redirect metadata
 uuid: b6b17c55-0532-5f97-8aeb-bd64a65a9ac8
+# Portal evidence does not establish a GlobalProtect App, PAN-OS or hardware CPE.
 query: http_title.lk:"/global-protect/login.esp"
 tags:
 - proto:http
 - product:globalprotect
 - type:vpn
 - vendor:palo-alto
-- cpe:/a:paloaltonetworks:globalprotect
 references:
-- https://www.paloaltonetworks.com/
-version: 20261214T143319Z
+- https://docs.paloaltonetworks.com/globalprotect/administration/globalprotect-user-authentication
+version: 20261219T103820Z
