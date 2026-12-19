@@ -1,10 +1,12 @@
-name: znc-0-058
-description: Detect znc (0.058)
+name: znc
+description: Detect the ZNC IRC bouncer web interface from its favicon
 uuid: c347c4e3-fabd-5cb1-9f10-0f7dec718934
 query: http_favicon_md5:33B04FB9F2EC918F5F14B41527E77F6D
 tags:
 - proto:http
-- product:znc-0-058
+- product:znc
 - vendor:znc
 - cpe:/a:znc:znc
-version: 20261214T143319Z
+references:
+- https://znc.in/
+version: 20261219T092912Z
