@@ -1,5 +1,7 @@
 # Release notes
 
+- Canonicalize CPE identity tags to `cpe:/a:vendor:product` (also h/o). Migrate existing identity tags and normalize compact aliases during import. Retag historical observations after importing the updated rules. Product identities and detection queries are unchanged.
+
 - Add nine HTTP product detections from EHole leads with passive evidence, and extend Nexus Repository Manager, Airflow, Prometheus, and Fisheye/Crucible with confirmed alternatives (issue #574).
 
 - Add passive banner detection for rsync, SNPP, Redis-compatible protocol, and the OpenVPN management interface from the Fingerprintx service review (issue #573).

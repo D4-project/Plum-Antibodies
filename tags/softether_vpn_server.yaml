@@ -7,4 +7,5 @@ tags:
 - type:vpn
 - product:softether_vpn
 - vendor:softether
-version: 20260918T053418Z
+- cpe:/a:softether:vpn
+version: 20261217T055515Z
