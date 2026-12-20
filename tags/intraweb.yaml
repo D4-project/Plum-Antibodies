@@ -1,0 +1,13 @@
+name: intraweb
+description: Detect Atozed IntraWeb interface branding from its legacy favicon
+uuid: 50200a3d-37eb-539f-8098-ffdb0b7cf7aa
+query: http_favicon_mmhash:896412703
+tags:
+- proto:http
+- product:intraweb
+- vendor:atozed
+- type:framework
+references:
+- https://www.atozed.com/intraweb/
+- https://www.atozed.com/2016/07/141-history/
+version: 20261220T152113Z
