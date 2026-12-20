@@ -1,5 +1,5 @@
 name: niagara-web-server
-description: Identify Niagara Web Server from its favicon or branded HTTP server identity
+description: Detect the Niagara web-server family across AX and Niagara 4
 uuid: 95d5c521-cf47-5ada-b893-439b72e925ac
 query: http_favicon_mmhash:-676077969 OR http_server.bg:"Niagara Web Server/"
 tags:
@@ -8,7 +8,8 @@ tags:
 - type:webserver
 - product:niagara-web-server
 - vendor:tridium
+# Family-wide markers do not distinguish AX from Niagara 4 for CPE attribution.
 references:
 - https://www.tridium.com/content/dam/tridium/en/documents/events/tri-tridiumtalk-upgrading-niagara-containers-en.pdf
-- https://github.com/rapid7/recog/blob/f1191e24332c51d6a3d98457f64fba8dec340784/xml/http_servers.xml#L3412-L3419
-version: 20261124T175110Z
+- https://github.com/tridium/summit16-presentations/blob/master/migrating-from-ax-to-n4/README.md
+version: 20261220T103615Z
