@@ -1,5 +1,5 @@
 name: cisco-asa
-description: Detect Cisco ASA (firewall)
+description: Detect Cisco ASA-family TLS branding from its temporary certificate issuer
 uuid: 7f327ad2-f710-5f80-8136-745e0601afd7
 query: x509_issuer:"cn=asa temporary self signed certificate"
 tags:
@@ -7,7 +7,9 @@ tags:
 - vendor:cisco
 - product:cisco-asa
 - type:firewall
-- cpe:/h:cisco:asa
+# This shared certificate identity does not establish a hardware model or deployment form.
 references:
 - https://www.cisco.com/
-version: 20261214T143319Z
+- https://www.cisco.com/c/en/us/td/docs/security/asa/asa916/asav/getting-started/asav-916-gsg/asav_intro.html
+- https://www.cisco.com/c/en/us/td/docs/security/asa/asa922/asdm722/general/asdm-722-general-config/intro-intro.pdf
+version: 20261220T143950Z
