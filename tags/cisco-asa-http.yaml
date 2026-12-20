@@ -1,5 +1,5 @@
 name: cisco-asa-http
-description: Detect Cisco ASA HTTP server (firewall)
+description: Detect Cisco ASA-family HTTP branding from the Cisco AWARE Server header
 uuid: 349582d5-dd8f-4435-80d0-a3eb3d295bc0
 query: http_server.bg:"Cisco AWARE"
 tags:
@@ -7,7 +7,7 @@ tags:
 - vendor:cisco
 - product:cisco-asa
 - type:firewall
+# The AWARE version token does not establish an ASA firmware release or physical model.
 references:
-- https://github.com/nmap/nmap/blob/68739db8e4ec139c3865a33073c76c6fd13fb96c/nmap-service-probes#L8348
-- https://github.com/nmap/nmap/blob/68739db8e4ec139c3865a33073c76c6fd13fb96c/nmap-service-probes#L12183
-version: 20261113T094159Z
+- https://www.cisco.com/c/en/us/td/docs/security/asa/asa916/asav/getting-started/asav-916-gsg/asav_intro.html
+version: 20261220T144252Z

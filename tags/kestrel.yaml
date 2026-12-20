@@ -1,6 +1,7 @@
 name: kestrel
-description: Detect ASP.NET Core Kestrel
+description: Detect the Kestrel HTTP server component from its Server header
 uuid: b7815c7d-caa1-5a5c-b22c-6d8ba3223039
+# A component header does not establish a specific .NET/ASP.NET product CPE.
 query: http_server:kestrel
 tags:
 - proto:http
@@ -9,4 +10,4 @@ tags:
 - vendor:microsoft
 references:
 - https://learn.microsoft.com/en-us/aspnet/core/fundamentals/servers/kestrel
-version: 20261124T175110Z
+version: 20261219T105423Z
