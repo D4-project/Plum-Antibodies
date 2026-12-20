@@ -1,7 +1,7 @@
 name: oracle-apex
-description: Detect Oracle APEX response headers
+description: Detect Oracle APEX applications from the ORA_WWV_APP_ session-cookie prefix
 uuid: 1470bbed-4cba-46f6-9f06-8c51168faf79
-query: http_header:x-apex-status-code OR http_header:x-apex-forward
+query: http_cookiename.bg:ORA_WWV_APP_
 tags:
 - proto:http
 - vendor:oracle
@@ -10,5 +10,5 @@ tags:
 - cpe:/a:oracle:apex
 references:
 - https://apex.oracle.com/
-- https://github.com/praetorian-inc/nerva/blob/a8e483323df3d3f885ef5c64264a6dbeba5b8d93/pkg/plugins/services/oracleords/oracleords.go
-version: 20261214T143319Z
+- https://docs.oracle.com/en/database/oracle/apex/23.1/aeapi/GET_COOKIE_PROPS-Procedure.html
+version: 20261220T145533Z
