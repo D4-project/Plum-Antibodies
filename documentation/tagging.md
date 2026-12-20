@@ -150,6 +150,23 @@ repository-owned producer before retagging. Do not globally delete shared
 and preserve unrelated manual rules. The retired producer's
 `product:cisco-router` and legacy `cpe:cisco:ios` contributions must disappear.
 
+### IBM Notes/Domino web branding consolidation, 2026-12-20
+
+`tags/ibm-notes-domino-branding.yaml` retains UUID
+`c241cdfc-fcd4-5e0d-ae6d-aeff458986e7` and both previous favicon predicates.
+It emits only `vendor:ibm` and `proto:http`: historical web branding does not
+establish an installed Notes client or independently identify the server.
+The existing `tags/lotus_domino_http_server.yaml` continues to identify Domino
+from its explicit HTTP Server header.
+
+The duplicate `ibm-notes` rule (UUID `7a4d37bf-27bb-51fa-b414-e85c1a88dde7`)
+is recorded in `retired_rules.yaml`. Import the updated retained rule and remove
+or deactivate only the retired repository-owned producer before retagging.
+The obsolete client-product contributions `product:ibm-notes` and
+`product:ibm-lotus-notes-collaboration-software` must disappear from these
+favicon-only producers. Preserve manual rules, independent Domino detections
+and shared IBM vendor tags.
+
 ## Tag names
 
 Tags use normalized `<namespace>:<value>` values. Common namespaces:
