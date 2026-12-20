@@ -41,3 +41,6 @@ retired_rules:
   uuid: bb0cf18e-cb95-5d85-8b8c-93a73de49eda
   replaced_by: 69b46371-8c2d-4f2f-b993-017cdb77c7f9
   # The shared favicon remains in cisco-web-interface (90864c9f-c213-4c71-b5df-012907141938).
+- name: ibm-notes
+  uuid: 7a4d37bf-27bb-51fa-b414-e85c1a88dde7
+  replaced_by: c241cdfc-fcd4-5e0d-ae6d-aeff458986e7
