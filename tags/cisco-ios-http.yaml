@@ -1,14 +1,12 @@
 name: cisco-ios-http
-description: Detect Cisco IOS HTTP management
+description: Detect Cisco IOS-family HTTP Server branding
 uuid: 69b46371-8c2d-4f2f-b993-017cdb77c7f9
-# IOS HTTP markers are shared by multiple device families.
+# Branded headers identify the family; the shared level-15 realm alone is not Cisco-specific.
 query: http_server.bg:cisco-IOS/ OR http_server.bg:"cisco-IOS Technologies/"
-  OR http_headval:www-authenticate:'Basic realm="level 15 access"'
 tags:
 - proto:http
 - vendor:cisco
 - product:ios
-- cpe:/o:cisco:ios
 references:
-- https://github.com/nmap/nmap/blob/68739db8e4ec139c3865a33073c76c6fd13fb96c/nmap-service-probes#L7122
-version: 20261214T143319Z
+- https://www.cisco.com/c/en/us/products/ios-nx-os-software/ios-technologies/index.html
+version: 20261220T144734Z
