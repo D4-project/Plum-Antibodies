@@ -1,8 +1,10 @@
 name: fortigate
-description: Detect FortiGate (firewall)
+description: Detect FortiGate branding or an FG certificate subject corroborated by a Fortinet issuer
 uuid: f7e104bc-5bb6-5e3d-b4f4-49ef7005c78c
-query: x509_subject_cn.bg:FG OR x509_subject.lk:fortigate OR x509_issuer_cn.bg:fortinet
-  OR http_title.lk:fortigate OR http_etag.bg:"83-6"
+# A bare FG prefix, Fortinet issuer, or short ETag is not FortiGate-specific.
+query: >-
+  x509_subject_cn.bg:FG AND x509_issuer_cn.bg:fortinet
+  OR x509_subject.lk:fortigate OR http_title.lk:fortigate
 tags:
 - product:fortigate
 - vendor:fortinet
@@ -10,4 +12,5 @@ tags:
 references:
 - https://www.fortinet.com/
 - https://www.fortinet.com/fr/products/next-generation-firewall
-version: 20261205T232539Z
+- https://docs.fortinet.com/document/fortigate-private-cloud/7.4.0/openstack-administration-guide/662013/downloading-the-fortigate-vm-virtual-appliance-deployment-package
+version: 20261220T145940Z
