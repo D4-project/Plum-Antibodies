@@ -1,0 +1,9 @@
+name: hpe-banner
+description: Detect Hewlett Packard Enterprise branding in a service banner
+uuid: a77ca3af-30b2-46ce-8db9-0f92e8ae411d
+query: banner.lk:"hewlett packard enterprise development lp"
+tags:
+- vendor:hpe
+references:
+- https://www.hpe.com/
+version: 20261219T102841Z
