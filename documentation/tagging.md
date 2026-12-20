@@ -129,6 +129,44 @@ Existing installations need the retained definition imported and the retired SQL
 producer removed or deactivated before reconciliation can eliminate the old
 product tag. Shared `vendor:elastic` contributions must survive.
 
+### Cisco interface consolidation, 2026-12-20
+
+The retired `cisco-router` rule (`tags/cisco_router.yaml`, UUID
+`bb0cf18e-cb95-5d85-8b8c-93a73de49eda`) combined generic Cisco branding with
+IOS management markers and incorrectly classified every match as a router.
+
+The exact `Server: cisco-IOS` condition now belongs to
+`tags/cisco-ios-http.yaml` (UUID `69b46371-8c2d-4f2f-b993-017cdb77c7f9`).
+The shared favicon remains covered by the existing `tags/cisco-web-interface.yaml`
+(UUID `90864c9f-c213-4c71-b5df-012907141938`), without an IOS or router claim.
+Standalone privilege-level authentication realms no longer establish Cisco or
+IOS identity; observed realm responses with the explicit Server header remain
+covered. No OS CPE is inferred by either retained rule.
+
+`retired_rules.yaml` records the old identity and its primary HTTP replacement.
+Import the updated definition and remove or deactivate only the retired
+repository-owned producer before retagging. Do not globally delete shared
+`vendor:cisco`, `product:ios` or `type:router` values contributed by other rules,
+and preserve unrelated manual rules. The retired producer's
+`product:cisco-router` and legacy `cpe:cisco:ios` contributions must disappear.
+
+### IBM Notes/Domino web branding consolidation, 2026-12-20
+
+`tags/ibm-notes-domino-branding.yaml` retains UUID
+`c241cdfc-fcd4-5e0d-ae6d-aeff458986e7` and both previous favicon predicates.
+It emits only `vendor:ibm` and `proto:http`: historical web branding does not
+establish an installed Notes client or independently identify the server.
+The existing `tags/lotus_domino_http_server.yaml` continues to identify Domino
+from its explicit HTTP Server header.
+
+The duplicate `ibm-notes` rule (UUID `7a4d37bf-27bb-51fa-b414-e85c1a88dde7`)
+is recorded in `retired_rules.yaml`. Import the updated retained rule and remove
+or deactivate only the retired repository-owned producer before retagging.
+The obsolete client-product contributions `product:ibm-notes` and
+`product:ibm-lotus-notes-collaboration-software` must disappear from these
+favicon-only producers. Preserve manual rules, independent Domino detections
+and shared IBM vendor tags.
+
 ## Tag names
 
 Tags use normalized `<namespace>:<value>` values. Common namespaces:

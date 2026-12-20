@@ -6,6 +6,7 @@ tags:
 - proto:ssh
 - product:proftpd
 - vendor:proftpd
+- cpe:/a:proftpd:proftpd
 references:
 - https://www.proftpd.org/docs/contrib/mod_sftp.html
-version: 20260918T073534Z
+version: 20261217T055217Z

@@ -6,6 +6,7 @@ tags:
 - proto:ftp
 - product:filezilla
 - vendor:filezilla
+- cpe:/a:filezilla-project:filezilla_server
 references:
 - https://filezilla-project.org/
-version: 20261205T232539Z
+version: 20261217T054732Z
