@@ -1,0 +1,15 @@
+name: nagios-network-analyzer
+description: Detect Nagios Network Analyzer from its favicon and product-specific title
+uuid: 02e663ad-42b9-4fda-b156-72f99fe5cbfa
+query: >-
+  http_favicon_md5:1C4201C7DA53D6C7E48251D3A9680449
+  AND http_title.lk:"Nagios Network Analyzer"
+tags:
+- proto:http
+- product:nagios-network-analyzer
+- vendor:nagios
+- type:monitoring
+- cpe:/a:nagios:network_analyzer
+references:
+- https://www.nagios.com/products/nagios-network-analyzer/
+version: 20261219T094002Z

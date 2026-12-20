@@ -1,12 +1,13 @@
 name: cisco-unified-cm
 description: Detect Cisco Unified Communications Manager (VoIP)
 uuid: 63d4ef0a-d300-4f13-a803-1fc1f18a7023
-query: http_title.bg:"Cisco Unified CM Console"
+query: http_title.bg:"Cisco Unified CM"
 tags:
 - proto:http
 - vendor:cisco
 - product:cisco-unified-cm
 - type:voip
+- cpe:/a:cisco:unified_communications_manager
 references:
-- https://github.com/projectdiscovery/nuclei-templates/blob/284011e2bdb299c882d62a3fb6466f73a3b8d4e8/http/exposed-panels/cisco-cm-panel.yaml
-version: 20261113T094159Z
+- https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/admin/15/adminGd/cucm_b_administration-guide-15/cucm_b_test-adminguide_chapter_00.html
+version: 20261219T112245Z

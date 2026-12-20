@@ -17,7 +17,8 @@ def validate_tag(raw_tag):
     to their stored form. Namespaces begin with a letter. Values begin with an
     alphanumeric character and may contain letters, digits, ``!``, ``.``,
     ``_``, ``-``, ``/``, and additional ``:`` separators (for example
-    ``cpe:cisco:ios``).
+    ``cpe:/a:openbsd:openssh``). Compact CPE part prefixes such as
+    ``cpe:a:`` are canonicalized to ``cpe:/a:`` (also for ``h`` and ``o``).
     """
     if not isinstance(raw_tag, str):
         raise TagValidationError("every tag must be a string")
@@ -25,6 +26,7 @@ def validate_tag(raw_tag):
     tag = raw_tag.strip().lower()
     while tag.startswith("tag:") and tag.count(":") >= 2:
         tag = tag.split(":", 1)[1].strip()
+    tag = re.sub(r"^cpe:([aho]):", r"cpe:/\1:", tag)
     if not TAG_RE.fullmatch(tag):
         raise TagValidationError(
             "tag must use namespace:value syntax with no whitespace"
