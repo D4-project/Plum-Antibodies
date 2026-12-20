@@ -37,3 +37,7 @@ retired_rules:
 - name: windows-generic
   uuid: ec9dc89a-450e-505b-9dbc-1cc210138468
   replaced_by: dc0751ed-c102-5f3e-a135-d59847b9be56
+- name: cisco-router
+  uuid: bb0cf18e-cb95-5d85-8b8c-93a73de49eda
+  replaced_by: 69b46371-8c2d-4f2f-b993-017cdb77c7f9
+  # The shared favicon remains in cisco-web-interface (90864c9f-c213-4c71-b5df-012907141938).
