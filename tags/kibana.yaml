@@ -1,10 +1,19 @@
 name: kibana
-description: Detect Kibana
+description: Detect Kibana interface branding from its published favicon variants
 uuid: e243a300-caf9-500d-b92a-432497e09dd4
 query: http_favicon_mmhash:-267431135 OR http_favicon_mmhash:-759754862 OR http_favicon_mmhash:-1200737715
   OR http_favicon_mmhash:75230260 OR http_favicon_mmhash:1668183286
 tags:
 - proto:http
 - product:kibana
-- vendor:kibana
-version: 20260918T053418Z
+- vendor:elastic
+- cpe:/a:elastic:kibana
+# Shared/reused assets do not establish a release, installation authenticity, or an Elasticsearch backend.
+references:
+- https://www.elastic.co/kibana
+- https://github.com/elastic/kibana/tree/v3.1.3
+- https://github.com/elastic/kibana/tree/v4.0.0
+- https://github.com/elastic/kibana/tree/v5.0.0
+- https://github.com/elastic/kibana/tree/v6.0.0
+- https://github.com/elastic/kibana/tree/v7.0.0
+version: 20261220T160154Z
