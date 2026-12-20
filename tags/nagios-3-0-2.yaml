@@ -1,11 +1,15 @@
-name: nagios-3-0-2
-description: Detect nagios (3.0.2)
+name: nagios-core
+description: Detect Nagios Core from its favicon and product-specific title
 uuid: 4a66f80d-6d51-554c-bad4-db52d09b4dbe
-query: http_favicon_md5:1C4201C7DA53D6C7E48251D3A9680449
+query: >-
+  http_favicon_md5:1C4201C7DA53D6C7E48251D3A9680449
+  AND http_title.bg:"Nagios Core"
 tags:
 - proto:http
-- product:nagios-3-0-2
+- product:nagios-core
 - vendor:nagios
+- type:monitoring
+- cpe:/a:nagios:nagios
 references:
-- https://www.nagios.org/
-version: 20260918T053418Z
+- https://www.nagios.org/projects/nagios-core/
+version: 20261219T094002Z

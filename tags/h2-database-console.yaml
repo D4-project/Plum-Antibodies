@@ -8,7 +8,7 @@ tags:
 - vendor:h2database
 - type:database-management
 - lang:java
+- cpe:/a:h2database:h2
 references:
 - https://h2database.com/html/main.html
-- https://github.com/EdgeSecurityTeam/EHole/blob/9a91e0b3372537681d1b88a31cfab3d00620c1e5/finger.json
-version: 20261203T153057Z
+version: 20261217T054732Z
