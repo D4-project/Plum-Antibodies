@@ -1,5 +1,5 @@
 name: asp-net
-description: Detect ASP.NET
+description: Detect ASP.NET family markers shared by classic ASP.NET and ASP.NET Core
 uuid: 0bb123af-e12b-56fe-ad64-67f6bfd8d3f5
 query: http_favicon_mmhash:1772087922 OR http_headval:x-powered-by.bg:asp.net OR http_header:x-aspnet-version
   OR http_header:x-aspnetmvc-version
@@ -8,5 +8,8 @@ tags:
 - lang:asp
 - vendor:microsoft
 - product:asp-net
-- cpe:/a:microsoft:asp.net
-version: 20261214T143319Z
+# The shared template favicon does not distinguish the classic and Core CPE identities.
+references:
+- https://dotnet.microsoft.com/en-us/apps/aspnet
+- https://github.com/dotnet/aspnetcore/blob/v3.1.0/src/ProjectTemplates/Web.ProjectTemplates/content/BlazorServerWeb-CSharp/wwwroot/favicon.ico
+version: 20261220T103919Z
