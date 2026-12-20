@@ -2,11 +2,11 @@ name: cisco-ios-http
 description: Detect Cisco IOS-family HTTP Server branding
 uuid: 69b46371-8c2d-4f2f-b993-017cdb77c7f9
 # Branded headers identify the family; the shared level-15 realm alone is not Cisco-specific.
-query: http_server.bg:cisco-IOS/ OR http_server.bg:"cisco-IOS Technologies/"
+query: http_server:cisco-IOS OR http_server.bg:cisco-IOS/ OR http_server.bg:"cisco-IOS Technologies/"
 tags:
 - proto:http
 - vendor:cisco
 - product:ios
 references:
 - https://www.cisco.com/c/en/us/products/ios-nx-os-software/ios-technologies/index.html
-version: 20261220T144734Z
+version: 20261220T150348Z
