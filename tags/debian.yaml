@@ -1,5 +1,5 @@
 name: debian
-description: Detect Debian from SSH, Dovecot, HTTP headers, or Apache mod_status
+description: Detect Debian-branded software builds in SSH, Dovecot, and HTTP signatures
 uuid: d68bd172-a9b4-513d-94c2-ba7b9f87ad46
 query: >-
   banner.bg:ssh-2.0-openssh AND banner.lk:debian
@@ -10,8 +10,7 @@ query: >-
 tags:
 - vendor:debian
 - product:debian
-- type:linux
-- cpe:/o:debian:debian_linux
+# Distribution markers in applications do not independently establish the host operating system.
 references:
 - https://www.debian.org/
-version: 20261214T143319Z
+version: 20261220T105143Z
