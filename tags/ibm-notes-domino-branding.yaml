@@ -1,0 +1,11 @@
+name: ibm-notes-domino-branding
+description: Detect historical IBM Notes/Domino web branding without identifying an installed client
+uuid: c241cdfc-fcd4-5e0d-ae6d-aeff458986e7
+query: http_favicon_md5:639b61409215d770a99667b446c80ea1 OR http_favicon_mmhash:728788645
+tags:
+- proto:http
+- vendor:ibm
+# Shared web assets do not establish the Notes client or independently identify a Domino server.
+references:
+- https://www.ibm.com/docs/en/domino-designer/8.5.3?topic=guide-product-overview
+version: 20261220T150828Z

@@ -1,0 +1,13 @@
+name: gsoap
+description: Detect the gSOAP sample web server from its bundled favicon
+uuid: d2d89237-45e9-5143-bb1e-9cd3487deb7f
+query: http_favicon_md5:63D5627FC659ADFDD5B902ECAFE9100F
+tags:
+- proto:http
+- product:gsoap
+- vendor:genivia
+- cpe:/a:genivia:gsoap
+references:
+- https://www.genivia.com/products.html
+- https://android.googlesource.com/platform/external/gsoap/+/3282d8528a8cdefd7ee8056fe2f9a86182563443/samples/webserver/README.txt
+version: 20261219T115310Z
