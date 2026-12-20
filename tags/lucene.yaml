@@ -1,0 +1,13 @@
+name: lucene-web-branding
+description: Detect historical Apache Lucene web branding from its favicon
+uuid: 3c909e02-f4aa-584e-a50b-12c55a7a1b95
+query: http_favicon_md5:B8FE2EC1FCC0477C0D0F00084D824071
+tags:
+- proto:http
+- product:lucene
+- vendor:apache
+# Also served by static documentation; this does not establish a running Lucene library.
+references:
+- https://lucene.apache.org/core/2_9_4/index.html
+- https://lucene.apache.org/core/2_9_4/images/favicon.ico
+version: 20261219T115619Z
