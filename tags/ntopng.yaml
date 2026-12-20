@@ -1,0 +1,15 @@
+name: ntopng
+description: Detect ntopng using its shared favicon and product-specific login title
+uuid: f37a060e-097a-4eff-b4d1-44cde3cc48cd
+query: >-
+  http_favicon_md5:11ABB4301D06DCCC36D1B5F6DCAD093E
+  AND http_title:"Welcome to ntopng"
+tags:
+- proto:http
+- product:ntopng
+- vendor:ntop
+- type:monitoring
+- cpe:/a:ntop:ntopng
+references:
+- https://www.ntop.org/products/traffic-analysis/ntopng/
+version: 20261219T093501Z
