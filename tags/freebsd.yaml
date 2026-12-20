@@ -1,11 +1,13 @@
 name: freebsd
-description: Detect FreeBsd
+description: Detect OpenSSH advertising a FreeBSD build marker
 uuid: 731302f3-f4c8-5337-b7be-eb76668ec0f0
 query: banner.bg:ssh-2.0-openssh AND banner.lk:freebsd-
 tags:
 - proto:ssh
 - vendor:freebsd
 - product:freebsd
+# This advertised build marker does not independently establish the host operating system.
 references:
 - https://www.freebsd.org/
-version: 20260918T053418Z
+- https://github.com/freebsd/freebsd-src/blob/6fcdc18bdfb17c43eb05eb6289732e6adceb481a/crypto/openssh/version.h
+version: 20261220T104401Z
